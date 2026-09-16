@@ -12,7 +12,7 @@ function gamedat_ids_general(gamedat_ids)
 {
     gamedat_ids.GAMEID = 'infidel-mac-r22-s840522';
     gamedat_ids.MAX_OBJECTS = 249;         // "Object count"
-    gamedat_ids.MAX_GLOBALS = 999;         // 1+LastGlobal
+    gamedat_ids.MAX_GLOBALS = 176;         // 1+LastGlobal
     gamedat_ids.DICT_START = 0x3C2D;       // header word $08
     gamedat_ids.DICT_WORD_SIZE = 7;
     gamedat_ids.PROP_TABLE_START = 0x0BC3; // prop address for first obj
