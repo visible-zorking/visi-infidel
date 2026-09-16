@@ -17,3 +17,20 @@
 # Source files in arbitrary (alphabetical) order.
 # The second number is the order that code is generated in the game file.
 # (Which is, usually, the same order that the files are included.)
+SourceFile 1 infidel.zil      1
+SourceFile 2 ante.zil        12
+SourceFile 3 barge.zil       14
+SourceFile 4 camp.zil        16
+SourceFile 5 clock.zil        5
+SourceFile 6 crufty.zil       8
+SourceFile 7 cube.zil        15
+SourceFile 8 diamond.zil     13
+SourceFile 9 globals.zil      3
+SourceFile 10 interrupts.zil 10
+SourceFile 11 macros.zil      2
+SourceFile 12 main.zil        6
+SourceFile 13 parser.zil      7
+SourceFile 14 ra.zil         11
+SourceFile 15 syntax.zil      4
+SourceFile 16 temple.zil     17
+SourceFile 17 verbs.zil       9
