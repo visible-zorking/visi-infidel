@@ -285,6 +285,64 @@ Object 247 ROOMS
 Object 248 LOCAL-GLOBALS
 Object 249 GLOBAL-OBJECTS
 
+# Attribute X ACTORBIT
+# Attribute X BURNBIT
+# Attribute X CLAMPBIT
+# Attribute X CLIMBBIT
+# Attribute X CONTBIT
+# Attribute X DONTTAKE
+# Attribute X DOORBIT
+# Attribute X DRINKBIT
+# Attribute X FOODBIT
+# Attribute X INVISIBLE
+# Attribute X NDESCBIT
+# Attribute X ONBIT
+# Attribute X OPENBIT
+# Attribute X READBIT
+# Attribute X RLANDBIT
+# Attribute X RMUNGBIT
+# Attribute X SEARCHBIT
+# Attribute X SURFACEBIT
+# Attribute X TAKEBIT
+# Attribute X TOOLBIT
+# Attribute X TOUCHBIT
+# Attribute X TRANSBIT
+# Attribute X TRYTAKEBIT
+# Attribute X TURNBIT
+# Attribute X VEHBIT
+# Attribute X VOWELBIT
+# Attribute X WEARBIT
+
+# Property X ACTION
+# Property X ADJECTIVE
+# Property X BRICK
+# Property X CAPACITY
+# Property X CONTFCN
+# Property X DESCFCN
+# Property X DESERT
+# Property X DOWN
+# Property X EAST
+# Property X ENDLESS
+# Property X FDESC
+# Property X GENERIC
+# Property X GLOBAL
+# Property X IN
+# Property X LDESC
+# Property X MAP
+# Property X NE
+# Property X NORTH
+# Property X NW
+# Property X OUT
+# Property X PSEUDO
+# Property X SE
+# Property X SIZE
+# Property X SOUTH
+# Property X SW
+# Property X SYNONYM
+# Property X TEXT
+# Property X UP
+# Property X VALUE
+# Property X WEST
 
 Global 0 HERE  OBJ
 Global 1 SCORE
