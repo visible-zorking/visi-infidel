@@ -279,7 +279,7 @@ Routine 56f6, 3 locals (0000, 0000, 0000)
  571b:  LOADW           #00,#08 -> -(SP)
  571f:  OR              (SP)+,#02 -> -(SP)
  5723:  STOREW          #00,#08,(SP)+
- 5728:  PRINT           "\n             .\n<-*  #  /!\  -  #  (=  =)\n\n::  *->  #  !!!\n"
+ 5728:  PRINT           "\n             .\n<-*  #  /!\\  -  #  (=  =)\n\n::  *->  #  !!!\n"
  576b:  LOADW           #00,#08 -> -(SP)
  576f:  AND             (SP)+,#fffd -> -(SP)
  5775:  STOREW          #00,#08,(SP)+
@@ -290,7 +290,7 @@ Routine 56f6, 3 locals (0000, 0000, 0000)
  5798:  LOADW           #00,#08 -> -(SP)
  579c:  OR              (SP)+,#02 -> -(SP)
  57a0:  STOREW          #00,#08,(SP)+
- 57a5:  PRINT           "\n             -     !=!\n<-*  #  /!\  .  #  ! !\n\n::  *->  #  !!!\n"
+ 57a5:  PRINT           "\n             -     !=!\n<-*  #  /!\\  .  #  ! !\n\n::  *->  #  !!!\n"
  57ea:  LOADW           #00,#08 -> -(SP)
  57ee:  AND             (SP)+,#fffd -> -(SP)
  57f4:  STOREW          #00,#08,(SP)+
@@ -300,7 +300,7 @@ Routine 56f6, 3 locals (0000, 0000, 0000)
  5804:  LOADW           #00,#08 -> -(SP)
  5808:  OR              (SP)+,#02 -> -(SP)
  580c:  STOREW          #00,#08,(SP)+
- 5811:  PRINT           "\n                      -\n<-*  #  /!\  (.)  #  ! !\n                      -\n\n           -\n::  (  #  ! !\n           -\n"
+ 5811:  PRINT           "\n                      -\n<-*  #  /!\\  (.)  #  ! !\n                      -\n\n           -\n::  (  #  ! !\n           -\n"
  5876:  LOADW           #00,#08 -> -(SP)
  587a:  AND             (SP)+,#fffd -> -(SP)
  5880:  STOREW          #00,#08,(SP)+
@@ -7791,7 +7791,7 @@ Routine ec58, 2 locals (0000, 0000)
  ecbf:  LOADW           #00,#08 -> -(SP)
  ecc3:  OR              (SP)+,#02 -> -(SP)
  ecc7:  STOREW          #00,#08,(SP)+
- eccc:  PRINT           "\n     /!\\n"
+ eccc:  PRINT           "\n     /!\\\n"
  ecd7:  LOADW           #00,#08 -> -(SP)
  ecdb:  AND             (SP)+,#fffd -> -(SP)
  ece1:  STOREW          #00,#08,(SP)+
@@ -9425,11 +9425,11 @@ Routine 11858, 0 locals ()
 11986: S015 "(@@@)"
 11992: S016 "(@@@@)"
 119a0: S017 " ."
-119a2: S018 "\"
+119a2: S018 "\\"
 119a4: S019 " /"
 119a6: S020 ". "
 119a8: S021 "/"
-119aa: S022 " \"
+119aa: S022 " \\"
 119ac: S023 "Quite beautiful, no?"
 119bc: S024 "They're quite huge, aren't they?"
 119d4: S025 "You wake slowly, sit up in your bunk, look around the tent, and try to ignore the pounding in your head, the cottony taste in your mouth, and the ache in your stomach. The droning of a plane's engine breaks the stillness and you realize that things outside are quiet -- too quiet. You know that this can mean only one thing: your workmen have deserted you. They complained over the last few weeks, grumbling about the small pay and lack of food, and your inability to locate the pyramid. And after what you stupidly did yesterday, trying to make them work on a holy day, their leaving is understandable.\n\nThe Professor's map was just an ancient map -- as worthless as an ice cube in the Arctic without an instrument fine enough to accurately measure longitude and latitude. You knew that the site was nearby. You dug, and you ordered the workers to dig, even without the box. As you listen to the plane and rub your aching eyes, you pray they left you supplies enough to find the pyramid and to survive, and that the plane's carrying the long-overdue box."
