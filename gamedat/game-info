@@ -89,19 +89,19 @@ Object 49 MATCHES
 Object 50 FOLDED-COT
 Object 51 COT
 Object 52 ROCK-LOCK
-# Object 53: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 54: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 55: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 56: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 57: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 58: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 59: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 60: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
-# Object 61: "Desert" EX1 EX2 EX3 EX4 EX5 EX6 EX7 EX8 EX9 ENDLESS-DESERT
+Object 53 EX9
+Object 54 EX8
+Object 55 EX7
+Object 56 EX6
+Object 57 EX5
+Object 58 EX4
+Object 59 EX3
+Object 60 EX2
+Object 61 EX1
 Object 62 TENT2
-# Object 63: "Southern Path" P6 P8
+Object 63 P8
 Object 64 P7
-# Object 65: "Southern Path" P6 P8
+Object 65 P6
 Object 66 P5
 Object 67 ROCK-S
 Object 68 P4
@@ -307,7 +307,7 @@ Object 249 GLOBAL-OBJECTS
 # Attribute X RMUNGBIT
 # Attribute X SEARCHBIT
 # Attribute X SURFACEBIT
-# Attribute X TAKEBIT
+Attribute 15 TAKEBIT
 # Attribute X TOOLBIT
 # Attribute X TOUCHBIT
 # Attribute X TRANSBIT
@@ -317,36 +317,37 @@ Object 249 GLOBAL-OBJECTS
 # Attribute X VOWELBIT
 # Attribute X WEARBIT
 
-# Property X ACTION
-# Property X ADJECTIVE
-# Property X BRICK
-# Property X CAPACITY
-# Property X CONTFCN
-# Property X DESCFCN
-# Property X DESERT
-# Property X DOWN
-# Property X EAST
-# Property X ENDLESS
-# Property X FDESC
-# Property X GENERIC
-# Property X GLOBAL
-# Property X IN
-# Property X LDESC
-# Property X MAP
-# Property X NE
-# Property X NORTH
-# Property X NW
-# Property X OUT
-# Property X PSEUDO
-# Property X SE
-# Property X SIZE
-# Property X SOUTH
-# Property X SW
-# Property X SYNONYM
-# Property X TEXT
-# Property X UP
-# Property X VALUE
-# Property X WEST
+
+Property 2 GENERIC  RTN
+Property 3 DESERT  INT
+Property 4 ENDLESS  INT
+Property 5 BRICK  INT
+Property 6 MAP  INT
+Property 7 FDESC  STR
+Property 8 LDESC  STR
+Property 9 VALUE  INT
+Property 10 TEXT  STR
+Property 11 ADJECTIVE  ADJS
+Property 12 ACTION  RTN
+Property 13 CAPACITY  INT
+Property 14 SIZE  INT
+Property 15 CONTFCN  RTN
+Property 16 PSEUDO  WORDRTNS
+Property 17 GLOBAL  OBJS
+Property 18 DESCFCN  RTN
+Property 19 SYNONYM  WORDS
+Property 20 NW  DIR
+Property 21 NE  DIR
+Property 22 SW  DIR
+Property 23 SE  DIR
+Property 24 OUT  DIR
+Property 25 IN  DIR
+Property 26 DOWN  DIR
+Property 27 UP  DIR
+Property 28 SOUTH  DIR
+Property 29 WEST  DIR
+Property 30 EAST  DIR
+Property 31 NORTH  DIR
 
 Global 0 HERE  OBJ
 Global 1 SCORE
