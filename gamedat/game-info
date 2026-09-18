@@ -417,17 +417,17 @@ Global 66 STOOD-UP
 Global 67 COPR-NOTICE
 Global 68 FUMBLE-NUMBER
 Global 69 LUCKY
-### Global 70 ###
-### Global 71 ###
+Global 70 DEATHS  UNUSED
+Global 71 DEAD  UNUSED
 Global 72 SCORE-MAX
-### Global 73 ###
+Global 73 WON-FLAG  UNUSED
 Global 74 BASE-SCORE
 Global 75 DESC-OBJECT
-### Global 76 ###
-### Global 77 ###
+Global 76 SUPER-BRIEF
+Global 77 VERBOSE
 Global 78 P-MOBY-FOUND
-### Global 79 ### P-ONEOBJ, P-CSPTR, P-CEPTR
-### Global 80 ### P-ONEOBJ, P-CSPTR, P-CEPTR
+Global 79 P-CEPTR
+Global 80 P-CSPTR
 Global 81 P-GETFLAGS
 Global 82 P-MATCHLEN
 Global 83 P-OCLAUSE
