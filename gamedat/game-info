@@ -116,7 +116,7 @@ Object 76 TENT-OBJ
 Object 77 ROCK
 Object 78 FIRE
 Object 79 FIREPIT
-# Object 80: "thicket" THICKET THICKETS
+Object 80 THICKETS
 Object 81 NILE-RIBBAH
 Object 82 RIVER-BANK
 Object 83 NASTY-CROC
@@ -246,7 +246,7 @@ Object 204 EAST-STAIRS
 Object 205 NORTH-STAIRS
 Object 206 CHAMBER-OF-RA
 # Object 207: "such thing" FOO-TOOL NOT-HERE-OBJECT
-# Object 208: "thicket" THICKET THICKETS
+Object 208 THICKET
 Object 209 FLAPS
 Object 210 DECK
 Object 211 BOAT
