@@ -291,10 +291,14 @@ Attribute 2 DONTTAKE
 Attribute 3 RLANDBIT
 Attribute 4 TURNBIT
 Attribute 5 READBIT
+Attribute 6 VICBIT
 Attribute 7 FOODBIT
 Attribute 8 DRINKBIT
 Attribute 9 DOORBIT
+Attribute 10 FLAMEBIT
 Attribute 11 BURNBIT
+Attribute 12 WEAPONBIT
+Attribute 13 VILLAIN
 Attribute 14 VEHBIT
 Attribute 15 TAKEBIT
 Attribute 16 CLIMBBIT
