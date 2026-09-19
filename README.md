@@ -28,7 +28,7 @@ The fonts used are Courier Prime, Lato, and Libre Baskerville. The header backgr
 
 [zorkmap]: https://infodoc.plover.net/maps/zork1.pdf
 
-Infidel itself was originally written by Michael Berlyn. It is copyright 1983 (etc) by Infocom, then Activision, then renamed to Mediagenic, then Bobby Kotick bought it and renamed it Activision, then Vivendi bought it and merged it with Blizzard, then Microsoft consumed the lot.
+Infidel itself was originally written by Michael Berlyn, assisted by Patricia Fogleman and Muffy Berlyn. It is copyright 1983 (etc) by Infocom, then Activision, then renamed to Mediagenic, then Bobby Kotick bought it and renamed it Activision, then Vivendi bought it and merged it with Blizzard, then Microsoft consumed the lot.
 
 Thus, the Infidel source code is copyright 2025 by Microsoft. Microsoft has not released this game as open source, but I'm going at it regardless.
 
