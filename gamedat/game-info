@@ -367,9 +367,9 @@ Global 10 MINS-LAT
 Global 11 SECS-LON
 Global 12 SECS-LAT
 Global 13 DESERT-HACK
-### Global 14 ###
+Global 14 DESERT-TABLE  TABLE
 Global 15 DESERT-LOC
-Global 16 REENTRY-TBL
+Global 16 REENTRY-TBL  DATA
 Global 17 TOLD-IT
 Global 18 SAND-FILLED
 Global 19 SANDY-CANTEEN
@@ -476,16 +476,16 @@ Global 118 P-TABLE
 Global 119 PRSO
 Global 120 PRSI
 Global 121 PRSA
-### Global 122 ###
-### Global 123 ### P-XADJN, P-XADJN
-### Global 124 ### P-XNAM, P-XADJ, P-XNAM, P-XADJ
-### Global 125 ### P-XNAM, P-XADJ, P-XNAM, P-XADJ
+Global 122 GWIM-DISABLE  UNUSED
+Global 123 P-XADJN
+Global 124 P-XADJ
+Global 125 P-XNAM
 Global 126 START-STR  STR
 Global 127 L-PRSI
 Global 128 L-PRSO
 Global 129 L-PRSA
-### Global 130 ### P-MULT, P-NOT-HERE
-### Global 131 ### P-MULT, P-NOT-HERE
+Global 130 P-NOT-HERE
+Global 131 P-MULT
 Global 132 P-WON
 Global 133 PLAYER
 Global 134 CLOCK-WAIT
