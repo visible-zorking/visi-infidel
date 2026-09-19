@@ -531,6 +531,24 @@ Global 173 ACTIONS  table created from SYNTAX
 Global 174 PREACTIONS  table created from SYNTAX
 Global 175 VERBS  table created from SYNTAX
 
+# Argument type info for routines that are hard to guess.
+
+RoutineType - ACLAUSE-WIN WORD
+RoutineType - CLAUSE - - WORD
+RoutineType - CLAUSE-ADD WORD
+RoutineType - CLAUSE-COPY TABLE TABLE WORD
+RoutineType - DO-SL OBJ SLOCBITS SLOCBITS
+RoutineType - DO-WALK PROP
+RoutineType - FIND-IN OBJ ATTR
+RoutineType - GWIM ATTRZ SLOCBITS PREP
+RoutineType - ITAKE-CHECK TABLE SLOCBITS
+RoutineType - ORPHAN GLINE GLINE
+RoutineType - PERFORM ACTION PERFORMO PERFORMI
+RoutineType - PICK-ONE TABLE
+RoutineType - SYNTAX-FOUND GLINE
+RoutineType - V-CLIMB-UP PROP
+RoutineType - WT? WORD PSTYPE P1TYPE
+
 
 # Map connections that don't come directly from room properties.
 # (These are used for the "list rooms in order of closeness to you"
