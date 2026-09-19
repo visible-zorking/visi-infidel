@@ -22,3 +22,4 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 ### EMPTY-MATCHES has broken adjective
 ### SURFACEBIT used for an open flag
 ### DONTTAKE vs TRYTAKEBIT?
+### always LUCKY
