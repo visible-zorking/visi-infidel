@@ -530,3 +530,15 @@ Global 172 PREPOSITIONS
 Global 173 ACTIONS
 Global 174 PREACTIONS
 Global 175 VERBS
+
+
+# Map connections that don't come directly from room properties.
+# (These are used for the "list rooms in order of closeness to you"
+# display tab.)
+
+MapExtraConn - CHAMBER-OF-RA UP EX8
+MapExtraConn - CHAMBER-OF-RA NORTH LANDING-ZERO
+MapExtraConn - CHAMBER-OF-RA EAST LANDING-ONE
+MapExtraConn - CHAMBER-OF-RA SOUTH LANDING-TWO
+MapExtraConn - CHAMBER-OF-RA WEST LANDING-THREE
+
