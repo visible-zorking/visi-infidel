@@ -73,12 +73,12 @@ export function AboutPage()
             <div className="AboutPage">
                 <h2>What&#x2019;s going on?</h2>
                 <p>
-                    You are playing <i>TITLE</i>, the classic Infocom text adventure.
+                    You are playing <i>Infidel</i>, the classic Infocom text adventure.
                     And you are watching the Z-machine execute the game,
                     live, as you play.
                 </p>
                 <p>
-                    (In case it&#x2019;s not obvious: <em>SPOILERS</em> for <i>TITLE</i>.
+                    (In case it&#x2019;s not obvious: <em>SPOILERS</em> for <i>Infidel</i>.
                     The source code gives away every secret and solution in the game.
                     The whole point of this project is to demonstrate how
                     Infocom games work!)
@@ -132,44 +132,50 @@ export function AboutPage()
                 <p>
                     <Commentary topic={ 'ABOUT' } />
                     Click on the green buttons to see commentary about{' '}
-                    <i>TITLE</i>&#x2019;s implementation. Notes, trivia, whatever came
+                    <i>Infidel</i>&#x2019;s implementation. Notes, trivia, whatever came
                     into my head as I was building the Visible Zorker!
                 </p>
                 <h2>The FEELIES</h2>
                 <p>
                     The <a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>{' '}
-                    tab is particularly important. <i>TITLE</i> originally
+                    tab is particularly important. <i>Infidel</i> originally
                     came with ###.... The Feelies tab
                     contains links to these documents, as well as other
                     commands you will need to play.
                 </p>
                 <h2>About this release</h2>
                 <p>
-                    <i>TITLE</i> was originally released in XXXX.
-                    The version you see here dates from XXXX. (The serial number
-                    &#x201C;XXXXXX&#x201D; shows the compile date.)
+                    <i>Infidel</i> was originally released in 1983.
+                    The version you see here dates from 1984. (The serial number
+                    &#x201C;840522&#x201D; shows the compile date.)
                     As with Zork, it was built using a proprietary system
                     called{' '}
                     <ExtWebLink url={ 'https://blog.zarfhome.com/2019/04/what-is-zil-anyway' } text={ 'ZIL' } />.
                     (For &#x201C;Zork Implementation Language&#x201D;.)
                 </p>
                 <p>
-                    This is the first known version, released in 1982.
-                    (The serial number
-                    &#x201C;820901&#x201D; shows the compile date.)
-                    A slightly later release (&#x201C;821021&#x201D;)
-                    was included in the &#x201C;
+                    The original 1983 release is the one most
+                    commonly seen today,
+                    because it was included in the &#x201C;
                     <ExtWebLink url={ 'https://archive.org/details/lost-treasures-of-infocom' } text={ 'Lost Treasures of Infocom' } />
                     &#x201D; collection and later collections.
-                    However, we do not have the source code for that
-                    release, so I selected the original for this exhibit.
-                    Archived evidence indicates that Infocom continued
-                    updating the source through XXXX.
+                    The 1984 release is only very slightly different.
+                    Notably, the hieroglyphic texts were tagged to display
+                    in a fixed-width font. This did not matter in 1983,
+                    because all the computers Infocom supported used
+                    fixed-width fonts! But in 1984 the Macintosh arrived.
+                    Infocom decided to use a proportional body font for
+                    their Mac games, so they had to tag fixed-width
+                    output specially.
+                </p>
+                <p>
+                    Since we all luxuriate in proportional fonts these days,
+                    I have selected the 1984 release for this exhibit.
                 </p>
                 <h2>Sources and acknowledgements</h2>
                 <p>
                     The game&#x2019;s source code was first{' '}
-                    <ExtWebLink url={ 'https://github.com/historicalsource/TITLE' } text={ 'publicly released' } />
+                    <ExtWebLink url={ 'https://github.com/historicalsource/infidel' } text={ 'publicly released' } />
                     {' '}by Jason Scott in April 2019.
                     I then combed through all known versions and posted my{' '}
                     <ExtWebLink url={ 'https://eblong.com/infocom/' } text={ 'Obsessively Complete Infocom Catalog' } />,
@@ -203,10 +209,12 @@ export function AboutPage()
                     <ExtWebLink url={ 'https://infodoc.plover.net/manuals/' } text={ 'InfoDoc Project' } />
                     {' '}and my own collection.
                     See also the{' '}
-                    <ExtWebLink url={ 'https://archive.org/details/XXXX' } text={ 'Internet Archive' } />.
+                    <ExtWebLink url={ 'https://archive.org/details/Infocom_Infidel_Apple' } text={ 'Internet Archive' } />.
                 </p>
                 <p>
-                    <i>TITLE</i> itself was originally written by XXXX.
+                    <i>Infidel</i> itself was originally written by Michael
+                    Berlyn, assisted by Patricia Fogleman and (likely)
+                    by Muffy Berlyn as well.
                     It is copyright 1983 (etc) by Infocom,
                     then Activision, then renamed to Mediagenic,
                     then Bobby Kotick bought it and renamed it Activision,
@@ -214,7 +222,7 @@ export function AboutPage()
                     then Microsoft consumed the lot.
                 </p>
                 <p>
-                    Thus, the <i>TITLE</i> source code is copyright 2025 by
+                    Thus, the <i>Infidel</i> source code is copyright 2025 by
                     Microsoft. Microsoft has not released this game as
                     open source, but I&#x2019;m going at it regardless.
                 </p>
