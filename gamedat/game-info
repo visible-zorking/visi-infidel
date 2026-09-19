@@ -549,6 +549,7 @@ RoutineType - SYNTAX-FOUND GLINE
 RoutineType - V-CLIMB-UP PROP
 RoutineType - WT? WORD PSTYPE P1TYPE
 
+RoutineType - LIGHT-THE OBJ
 
 # Map connections that don't come directly from room properties.
 # (These are used for the "list rooms in order of closeness to you"
