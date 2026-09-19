@@ -471,19 +471,19 @@ Global 113 P-DIR
 Global 114 P-LEN
 Global 115 P-CCSRC
 Global 116 P-SYNTAX
-### Global 117 ### P-ONEOBJ, P-CSPTR, P-CEPTR
+Global 117 P-ONEOBJ
 Global 118 P-TABLE
-### Global 119 ###
-### Global 120 ###
-### Global 121 ###
+Global 119 PRSO
+Global 120 PRSI
+Global 121 PRSA
 ### Global 122 ###
 ### Global 123 ### P-XADJN, P-XADJN
 ### Global 124 ### P-XNAM, P-XADJ, P-XNAM, P-XADJ
 ### Global 125 ### P-XNAM, P-XADJ, P-XNAM, P-XADJ
 Global 126 START-STR  STR
-### Global 127 ### L-PRSA, L-PRSO, L-PRSI
-### Global 128 ### L-PRSA, L-PRSO, L-PRSI
-### Global 129 ### L-PRSA, L-PRSO, L-PRSI
+Global 127 L-PRSI
+Global 128 L-PRSO
+Global 129 L-PRSA
 ### Global 130 ### P-MULT, P-NOT-HERE
 ### Global 131 ### P-MULT, P-NOT-HERE
 Global 132 P-WON
