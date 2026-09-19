@@ -286,8 +286,6 @@ Object 247 ROOMS
 Object 248 LOCAL-GLOBALS
 Object 249 GLOBAL-OBJECTS
 
-# Attribute X RMUNGBIT
-# Attribute X WEARBIT
 Attribute 1 CLAMPBIT
 Attribute 2 DONTTAKE
 Attribute 3 RLANDBIT
@@ -305,6 +303,7 @@ Attribute 18 NDESCBIT
 Attribute 19 TOOLBIT
 Attribute 20 CONTBIT
 Attribute 21 ONBIT
+Attribute 22 WEARBIT
 Attribute 23 TRANSBIT
 Attribute 24 SEARCHBIT
 Attribute 25 OPENBIT
@@ -313,6 +312,7 @@ Attribute 27 TRYTAKEBIT
 Attribute 28 SURFACEBIT
 Attribute 29 TOUCHBIT
 Attribute 30 INVISIBLE
+Attribute 31 RMUNGBIT
 
 
 Property 2 GENERIC  RTN
