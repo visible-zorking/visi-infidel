@@ -9,3 +9,16 @@
 
 ABOUT: Welcome to the commentary track!
 
+
+obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
+
+obj:GLOBALS: *Bug:* The [obj:KEY] is defined as being in `GLOBALS`, rather than [obj:GLOBAL-OBJECTS]. This accidentally creates `GLOBALS` as a nameless object which cannot be referred to. The [obj:KEY] can’t be referred to either.
+
+obj:KEY: The trunk key doesn’t appear in the game. This object is probably meant to support commands like `FIND KEY`. However, it was never fully implemented. It is accidentally located in an object called [obj:GLOBALS] (rather than the correct [obj:GLOBAL-OBJECTS]), so it can’t even be referred to.
+
+obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-STAIRWAY`. This is a typo for [~obj:TOP-OF-STAIRS]. (Which is not where the player starts anyhow; [rtn:GO] moves the player to [~obj:TENT] at startup time.)
+	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
+
+### EMPTY-MATCHES has broken adjective
+### SURFACEBIT used for an open flag
+### DONTTAKE vs TRYTAKEBIT?
