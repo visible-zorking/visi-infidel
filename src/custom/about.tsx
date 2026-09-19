@@ -135,13 +135,15 @@ export function AboutPage()
                     <i>Infidel</i>&#x2019;s implementation. Notes, trivia, whatever came
                     into my head as I was building the Visible Zorker!
                 </p>
-                <h2>The FEELIES</h2>
+                <h2>The archaeological record</h2>
                 <p>
                     The <a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>{' '}
                     tab is particularly important. <i>Infidel</i> originally
-                    came with ###.... The Feelies tab
-                    contains links to these documents, as well as other
-                    commands you will need to play.
+                    came with a map and a rubbing of a hieroglyphic stone,
+                    both crucial to solving the game&#x2019;s puzzles.
+                    It also included some story background which is less
+                    crucial but still fun to read.
+                    The Feelies tab contains links to these documents.
                 </p>
                 <h2>About this release</h2>
                 <p>
@@ -213,8 +215,7 @@ export function AboutPage()
                 </p>
                 <p>
                     <i>Infidel</i> itself was originally written by Michael
-                    Berlyn, assisted by Patricia Fogleman and (likely)
-                    by Muffy Berlyn as well.
+                    Berlyn, assisted by Patricia Fogleman and Muffy Berlyn.
                     It is copyright 1983 (etc) by Infocom,
                     then Activision, then renamed to Mediagenic,
                     then Bobby Kotick bought it and renamed it Activision,
