@@ -286,33 +286,33 @@ Object 247 ROOMS
 Object 248 LOCAL-GLOBALS
 Object 249 GLOBAL-OBJECTS
 
-Attribute 17 ACTORBIT
-Attribute 11 BURNBIT
-Attribute 1 CLAMPBIT
-Attribute 16 CLIMBBIT
-Attribute 20 CONTBIT
-Attribute 2 DONTTAKE
-Attribute 9 DOORBIT
-Attribute 8 DRINKBIT
-Attribute 7 FOODBIT
-Attribute 30 INVISIBLE
-Attribute 18 NDESCBIT
-Attribute 21 ONBIT
-Attribute 25 OPENBIT
-Attribute 5 READBIT
-Attribute 3 RLANDBIT
 # Attribute X RMUNGBIT
-Attribute 24 SEARCHBIT
-Attribute 28 SURFACEBIT
-Attribute 15 TAKEBIT
-Attribute 19 TOOLBIT
-Attribute 29 TOUCHBIT
-Attribute 23 TRANSBIT
-Attribute 27 TRYTAKEBIT
-Attribute 4 TURNBIT
-Attribute 14 VEHBIT
-Attribute 26 VOWELBIT
 # Attribute X WEARBIT
+Attribute 1 CLAMPBIT
+Attribute 2 DONTTAKE
+Attribute 3 RLANDBIT
+Attribute 4 TURNBIT
+Attribute 5 READBIT
+Attribute 7 FOODBIT
+Attribute 8 DRINKBIT
+Attribute 9 DOORBIT
+Attribute 11 BURNBIT
+Attribute 14 VEHBIT
+Attribute 15 TAKEBIT
+Attribute 16 CLIMBBIT
+Attribute 17 ACTORBIT
+Attribute 18 NDESCBIT
+Attribute 19 TOOLBIT
+Attribute 20 CONTBIT
+Attribute 21 ONBIT
+Attribute 23 TRANSBIT
+Attribute 24 SEARCHBIT
+Attribute 25 OPENBIT
+Attribute 26 VOWELBIT
+Attribute 27 TRYTAKEBIT
+Attribute 28 SURFACEBIT
+Attribute 29 TOUCHBIT
+Attribute 30 INVISIBLE
 
 
 Property 2 GENERIC  RTN
