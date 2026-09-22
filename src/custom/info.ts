@@ -27,15 +27,20 @@ export const sourcefile_presentation_list: string[] = [
 ];
 
 export const hieroglyph_table: { [key:string]: string[] } = {
+    'bang':               [ '!' ],
     'bangatbang':         [ '!@!' ],
     'bangdashbang':       [ '!-!', '! !' ],
+    'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
     'colcol':             [ '::' ],
     'dash':               [ '-' ],
+    'dashdot':            [ '-.' ],
     'dashgt':             [ '->' ],
+    'dotdotdotgt':        [ '...>' ],
     'fw':                 [ '/' ],
     'fwfwbkbk':           [ '//\\\\' ],
     'hash':               [ '#' ],
     'hashdot':            [ '#.' ],
+    'gtdotdotdot':        [ '>...' ],
     'openopencloseclose': [ '(())' ],
 };
 
@@ -44,6 +49,8 @@ const translation_table = [
     { addr: 66328, text: 'hash bangatbang colcol openopencloseclose bangatbang fwfwbkbk' },
     // rock-lock
     { addr: 63326, text: 'dashgt hashdot bangdashbang dash hash bangdashbang fw' },
+    // central-room
+    { addr: 22997, text: 'dotdotdotgt dashdot gtdotdotdot hash bang bangdashdashbang nl fw dotdotdotgt fw hash bangatbang' },
 ];
 
 export type Inscription = {
