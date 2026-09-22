@@ -26,3 +26,33 @@
 .FeeliesPage .Feelie {
     text-align: center;
 }
+
+.Hiero {
+    font-family: "Courier Prime";
+    white-space: pre-wrap;
+    font-size: 110%;
+    background-color: #FFE8D8;
+}
+.DarkTheme .Hiero {
+    background-color: #604000;
+}
+
+p.Hiero {
+    text-align: center;
+    padding: 2px 4px;
+}
+
+.TranslationTable {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.TranslationTable .Def {
+    padding-left: 1rem;
+    font-weight: bold;
+}
+
+.TranslationTable td.Hiero {
+    text-align: center;
+    padding: 2px 4px;
+}
