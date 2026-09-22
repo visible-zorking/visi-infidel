@@ -217,7 +217,6 @@ Object 178 HOLE-4
 Object 179 SLAB-SEAM
 Object 180 SLAB
 Object 181 ANNEX
-### CHIPS1, CHIPS2 only distinguishable in play
 Object 182 CHIPS2
 Object 183 CHIPS1
 Object 184 ROCKS
@@ -550,6 +549,7 @@ RoutineType - V-CLIMB-UP PROP
 RoutineType - WT? WORD PSTYPE P1TYPE
 
 RoutineType - GLOBAL-IN? OBJ OBJ
+RoutineType - JIGS-UP STR
 RoutineType - LIGHT-THE OBJ
 
 # Map connections that don't come directly from room properties.
