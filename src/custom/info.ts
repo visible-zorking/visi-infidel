@@ -39,9 +39,23 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'openopencloseclose': [ '(())' ],
 };
 
-export const translation_addrs: { [key:number]: string } = {
+const translation_table = [
     // cube
-    66328: 'hash bangatbang colcol openopencloseclose bangatbang fwfwbkbk',
+    { addr: 66328, text: 'hash bangatbang colcol openopencloseclose bangatbang fwfwbkbk' },
     // rock-lock
-    63326: 'dashgt hashdot bangdashbang dash hash bangdashbang fw',
+    { addr: 63326, text: 'dashgt hashdot bangdashbang dash hash bangdashbang fw' },
+];
+
+export type Inscription = {
+    addr: number,
+    hieros: string[],
 };
+
+export const translation_addrs: Map<number, Inscription> = new Map();
+
+if (true) {
+    for (let row of translation_table) {
+        let ls = row.text.split(' ');
+        translation_addrs.set(row.addr, { addr: row.addr, hieros: ls });
+    }
+}

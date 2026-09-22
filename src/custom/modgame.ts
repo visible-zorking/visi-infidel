@@ -4,7 +4,10 @@ import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from 
 
 import { translation_addrs } from './info';
 
-export type TranslationEntry = { addr: number, text: string };
+export type TranslationEntry = {
+    key: string,
+    hieros: string[],
+};
 
 let translation_list: TranslationEntry[] = [];
 const MAX_LIST = 40;
@@ -13,19 +16,23 @@ export function update_translation_list(ev: Event)
 {
     let detail: ZState = (ev as CustomEvent).detail;
 
-    let newentries = [];
+    let message: string[] = [];
     
     for (let addr of detail.strings) {
-        let ent = translation_addrs[addr];
+        let ent = translation_addrs.get(addr);
         if (!ent)
             continue;
-        if (translation_list.length && translation_list[translation_list.length-1].addr == addr) 
-            continue;
-        newentries.push({ addr: addr, text: ent });
+        message = [ ...message, ...ent.hieros ];
     }
 
-    if (newentries.length)
-        translation_list = [ ...translation_list, ...newentries ];
+    if (!message.length) 
+	return;
+
+    let key = message.join(' ');
+    if (translation_list.length && translation_list[translation_list.length-1].key == key) 
+	return;
+
+    translation_list.push({ key: key, hieros: message });
 
     if (translation_list.length > MAX_LIST)
         translation_list = translation_list.slice(translation_list.length - MAX_LIST);

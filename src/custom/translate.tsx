@@ -35,8 +35,7 @@ export function TranslatePage()
     
     let counter = 0;
     let ells = translationList.map((ent) => {
-        let symbols = ent.text.split(' ');
-        let sls = symbols.map((sym) =>
+        let sls = ent.hieros.map((sym) =>
             <HieroPair key={ counter++ } symbol={ sym } />
         );
         return (
