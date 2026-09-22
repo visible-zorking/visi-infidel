@@ -26,6 +26,19 @@ export const sourcefile_presentation_list: string[] = [
     'crufty.zil',
 ];
 
+export const hieroglyph_table: { [key:string]: string[] } = {
+    'bangatbang':         [ '!@!' ],
+    'bangdashbang':       [ '!-!', '! !' ],
+    'colcol':             [ '::' ],
+    'dash':               [ '-' ],
+    'dashgt':             [ '->' ],
+    'fw':                 [ '/' ],
+    'fwfwbkbk':           [ '//\\\\' ],
+    'hash':               [ '#' ],
+    'hashdot':            [ '#.' ],
+    'openopencloseclose': [ '(())' ],
+};
+
 export const translation_addrs: { [key:number]: string } = {
     // cube
     66328: 'hash bangatbang colcol openopencloseclose bangatbang fwfwbkbk',

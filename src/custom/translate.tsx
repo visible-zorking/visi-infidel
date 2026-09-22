@@ -6,6 +6,8 @@ import { get_translation_list } from './modgame';
 import { Commentary } from '../visi/widgets';
 import { check_commentary } from '../visi/combuild';
 
+import { hieroglyph_table } from './info';
+
 export function TranslatePage()
 {
     const [ translationList, setTranslationList ] = useState(get_translation_list());
@@ -33,10 +35,14 @@ export function TranslatePage()
     
     let counter = 0;
     let ells = translationList.map((ent) => {
+        let symbols = ent.text.split(' ');
+        let sls = symbols.map((sym) =>
+            <HieroPair key={ counter++ } symbol={ sym } />
+        );
         return (
-            <p key={ counter++ } className="Translation">
-                { ent.text }
-            </p>
+            <div key={ counter++ } className="Translation">
+                { sls }
+            </div>
         );
     });
     
@@ -52,6 +58,34 @@ export function TranslatePage()
             </div>
         </div>
     );
+}
+
+function HieroPair({ symbol }: { symbol:string })
+{
+    const hiero = hieroglyph_table[symbol];
+    if (!hiero) {
+        return (
+            <div className="HieroPair">???: { symbol }</div>
+        );
+    }
+
+    let ells: JSX.Element[] = [];
+
+    let counter = 0;
+    for (let val of hiero) {
+        if (counter != 0) {
+            ells.push(
+                <br key={ counter++ } />
+            );
+        }
+        ells.push(
+            <span key={ counter++ }>{ val }</span>
+        );
+    }
+    
+    return (
+        <div className="HieroPair">{ ells }</div>
+    )
 }
 
 const useRefDiv = () => useRef<HTMLDivElement>(null);
