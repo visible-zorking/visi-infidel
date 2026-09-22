@@ -25,3 +25,10 @@ export const sourcefile_presentation_list: string[] = [
     'interrupts.zil',
     'crufty.zil',
 ];
+
+export const translation_addrs: { [key:number]: string } = {
+    // cube
+    66328: 'hash bangatbang colcol openopencloseclose bangatbang fwfwbkbk',
+    // rock-lock
+    63326: 'dashgt hashdot bangdashbang dash hash bangdashbang fw',
+};
