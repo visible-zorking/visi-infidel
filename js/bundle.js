@@ -37476,7 +37476,7 @@ var bundle = (function (exports) {
   function AboutPage() {
       let rctx = reactExports.useContext(ReactCtx);
       let zstate = rctx.zstate;
-      let lastupdate = 'September 19, 2026';
+      let lastupdate = 'September 21, 2026';
       let curroom = '???';
       let firstobj = '';
       let map = new Map();
@@ -37538,6 +37538,13 @@ var bundle = (function (exports) {
       "Supporter": ["Cat", "Christopher", "Daniel Smith", "Derrell Piper", "Eric Neustadter", "Lachlan Cooper", "louis rodriguez", "Nevin", "Vivienne Dunstan"],
   };
 
+  function FeeliesPage() {
+      return (jsxRuntimeExports.jsx("div", { className: "ScrollContent", children: jsxRuntimeExports.jsxs("div", { className: "FeeliesPage", children: [jsxRuntimeExports.jsx("p", { children: "You have come to Egypt following the trail of a map and a hieroglyph-inscribed cube. As you begin the game, they are temporarily unavailable, but I trust you\u2019ll soon retrieve them." }), jsxRuntimeExports.jsx("h2", { children: "The map" }), jsxRuntimeExports.jsx("p", { children: "The map locates your encampment near the Nile. The firepit at the center of camp is at 24\u00B0 11\u2019 5\u201D N, 32\u00B0 12\u2019 37\u201D E." }), jsxRuntimeExports.jsxs("p", { children: ["An ", jsxRuntimeExports.jsx("code", { children: "X" }), " labelled \u201CHieroglyphic cube found here\u201D is at 24\u00B0 11\u2019 3\u201D N, 32\u00B0 12\u2019 43\u201D E."] }), jsxRuntimeExports.jsx(FeelieLink, { url: 'map.jpeg', width: 250, height: 206, text: 'The map' }), jsxRuntimeExports.jsx("h2", { children: "The cube" }), jsxRuntimeExports.jsx("p", { children: "Infocom did not go so far as to include a four-inch stone cube in the package. Instead, there was a rubbing with translation notes." }), jsxRuntimeExports.jsx("p", { children: "This was long before Unicode, so the game creates \u201Chieroglyphics\u201D from ASCII characters. The cube has this inscription:" }), jsxRuntimeExports.jsx("p", { className: "Hiero", children: "#  !@!  ::  (())  !@!  //\\\\" }), jsxRuntimeExports.jsx("p", { children: "You are provided with some translations to start you off:" }), jsxRuntimeExports.jsx("table", { className: "TranslationTable", children: jsxRuntimeExports.jsxs("tbody", { children: [jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "#" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "the" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "#." }), jsxRuntimeExports.jsx("td", { className: "Def", children: "this" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "::" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "and" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "(())" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "all" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "!@!" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "queen" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "-" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "sits / lies / rests" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "/" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "to / toward" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "->" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "through" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsxs("td", { className: "Hiero", children: ["!-!", jsxRuntimeExports.jsx("br", {}), "! !"] }), jsxRuntimeExports.jsx("td", { className: "Def", children: "entrance / door" })] }), jsxRuntimeExports.jsxs("tr", { children: [jsxRuntimeExports.jsx("td", { className: "Hiero", children: "//\\\\" }), jsxRuntimeExports.jsx("td", { className: "Def", children: "treasures" })] })] }) }), jsxRuntimeExports.jsx("p", { children: "The original looked like this:" }), jsxRuntimeExports.jsx(FeelieLink, { url: 'cube.jpeg', width: 250, height: 194, text: 'The cube' }), jsxRuntimeExports.jsx("h2", { children: "The journal and letter" }), jsxRuntimeExports.jsx("p", { children: "You also began with your personal diary, as well as a letter you were writing to one Rose Ellingsworth." }), jsxRuntimeExports.jsx("p", { children: "To summarize, you are a cad and a scoundrel who has gone behind the back of your boss (Craige) to steal his client (Rose Ellingsworth). Decades ago, Rose\u2019s father discovered hints of a \u201Clost pyramid.\u201D You figure on finding the pyramid itself, along with fame and fortune. Unfortunately the GPS navigation box you need is late arriving, and the local workers you hired are unhappy with you. Because you\u2019re a cad." }), jsxRuntimeExports.jsxs("p", { children: ["To read these documents in full, visit the", ' ', jsxRuntimeExports.jsx(ExtWebLink, { url: 'https://infodoc.plover.net/manuals/temp/infidel.pdf', text: 'InfoDoc Project' }), ". For high-resolution scans, visit the", ' ', jsxRuntimeExports.jsx(ExtWebLink, { url: 'https://archive.org/details/Infocom_Infidel_Apple/', text: 'Internet Archive' }), "."] })] }) }));
+  }
+  function FeelieLink({ url, text, width, height }) {
+      return (jsxRuntimeExports.jsxs("p", { className: "Feelie", children: [jsxRuntimeExports.jsx("a", { href: './pic/' + url, target: "_blank", children: jsxRuntimeExports.jsx("img", { src: './pic/thumb/' + url, width: width, height: height }) }), jsxRuntimeExports.jsx("br", {}), jsxRuntimeExports.jsx("a", { href: './pic/' + url, target: "_blank", children: text })] }));
+  }
+
   const tab_list = [
       ['activity', 'Activity'],
       ['objtree', 'World'],
@@ -37546,6 +37553,7 @@ var bundle = (function (exports) {
       ['timers', 'Timers'],
       ['grammar', 'Grammar'],
       ['filelist', 'Files'],
+      ['feelies', 'Feelies'],
       ['about', '?'],
   ];
   function TabbedPane() {
@@ -37598,6 +37606,9 @@ var bundle = (function (exports) {
               break;
           case 'about':
               tabcontent = jsxRuntimeExports.jsx(AboutPage, {});
+              break;
+          case 'feelies':
+              tabcontent = jsxRuntimeExports.jsx(FeeliesPage, {});
               break;
           default:
               tabcontent = jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [rctx.tab, " not implemented"] });
