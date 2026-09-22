@@ -84,7 +84,9 @@ function HieroPair({ symbol }: { symbol:string })
     }
     
     return (
-        <div className="HieroPair">{ ells }</div>
+        <div className="HieroPair">
+            <p className="Hiero">{ ells }</p>
+        </div>
     )
 }
 

@@ -56,3 +56,8 @@ p.Hiero {
     text-align: center;
     padding: 2px 4px;
 }
+
+.HieroPair {
+    display: inline-block;
+    margin: 4px;
+}
