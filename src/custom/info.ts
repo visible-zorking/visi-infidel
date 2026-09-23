@@ -31,12 +31,14 @@ export type HieroDictType = { [key:string]: string };
 export const hieroglyph_table: { [key:string]: string[] } = {
     'bang':               [ '!' ],
     'bangatbang':         [ '!@!' ],
+    'bangbangbang':       [ '!!!' ],
     'bangdashbang':       [ '!-!', '! !' ],
     'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
     'colcol':             [ '::' ],
     'dash':               [ '-' ],
     'dashdot':            [ '-.' ],
     'dashgt':             [ '->' ],
+    'dotdash':            [ '.-' ],
     'dotdotdotgt':        [ '...>' ],
     'fw':                 [ '/' ],
     'fwfwbkbk':           [ '//\\\\' ],
@@ -53,6 +55,7 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'ltcolcolcolcolgt':   [ '<::::>' ],
     'ltcolcolcolcoldotgt': [ '<::::.>' ],
     'openopencloseclose': [ '(())' ],
+    'stardashgt':         [ '*->' ],
 };
 
 const translation_table = [
@@ -64,6 +67,7 @@ const translation_table = [
     { addr: 22997, text: 'dotdotdotgt dashdot gtdotdotdot hash bang bangdashdashbang nl fw dotdotdotgt fw hash bangatbang' },
     // south-center
     { addr: 23137, text: 'ltdotgt ltcolgt ltcoldotgt nl ltcolcolgt ltcolcoldotgt ltcolcolcolgt nl ltcolcolcoldotgt ltcolcolcolcolgt ltcolcolcolcoldotgt' },
+    { addr: 53408, text: 'stardashgt hash bangbangbang colcol dotdotdotgt dotdash' },
     // bricks
     { addr: 85034, text: 'ltdotgt' },
     { addr: 85114, text: 'ltcolgt' },
