@@ -7,6 +7,14 @@ import { translation_addrs, HieroDictType } from './info';
 let hiero_dict: HieroDictType = {
     'hash': 'the',
     'hashdot': 'this',
+    'colcol': 'and',
+    'openopencloseclose': 'all',
+    'bangatbang': 'queen',
+    'dash': 'lies',
+    'fw': 'to',
+    'dashgt': 'through',
+    'bangdashbang': 'door',
+    'fwfwbkbk': 'treasures',
 };
 
 export type TranslationEntry = {
