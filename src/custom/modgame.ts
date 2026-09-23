@@ -2,7 +2,12 @@ import { unpack_address } from '../visi/gametypes';
 import { ZState, GnustoEngine } from '../visi/zstate';
 import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from '../visi/gamedat';
 
-import { translation_addrs } from './info';
+import { translation_addrs, HieroDictType } from './info';
+
+let hiero_dict: HieroDictType = {
+    'hash': 'the',
+    'hashdot': 'this',
+};
 
 export type TranslationEntry = {
     key: string,
@@ -26,11 +31,11 @@ export function update_translation_list(ev: Event)
     }
 
     if (!message.length) 
-	return;
+        return;
 
     let key = message.join(' ');
     if (translation_list.length && translation_list[translation_list.length-1].key == key) 
-	return;
+        return;
 
     translation_list = [ ...translation_list, { key: key, hieros: message } ];
 
@@ -43,6 +48,11 @@ export function update_translation_list(ev: Event)
 export function get_translation_list(): TranslationEntry[]
 {
     return translation_list;
+}
+
+export function get_hiero_dict(): HieroDictType
+{
+    return hiero_dict;
 }
 
 export function show_commentary_hook(topic: string, engine: GnustoEngine): string|null

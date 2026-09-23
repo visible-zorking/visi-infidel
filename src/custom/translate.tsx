@@ -2,15 +2,17 @@ import React from 'react';
 import { useState, useEffect, useLayoutEffect, useRef } from 'react';
 
 import { TranslationEntry } from './modgame';
-import { get_translation_list } from './modgame';
+import { get_translation_list, get_hiero_dict } from './modgame';
 import { Commentary } from '../visi/widgets';
 import { check_commentary } from '../visi/combuild';
 
-import { hieroglyph_table } from './info';
+import { hieroglyph_table, HieroDictType } from './info';
 
 export function TranslatePage()
 {
     const [ translationList, setTranslationList ] = useState(get_translation_list());
+    const [ hieroDict, setHieroDict ] = useState(get_hiero_dict());
+    
     let noderef = useRefDiv();
 
     useEffect(() => {
@@ -43,7 +45,7 @@ export function TranslatePage()
             }
             else {
                 return (
-                    <HieroPair key={ counter++ } symbol={ sym } />
+                    <HieroPair key={ counter++ } symbol={ sym } hieroDict={ hieroDict } />
                 );
             }
         });
@@ -68,7 +70,7 @@ export function TranslatePage()
     );
 }
 
-function HieroPair({ symbol }: { symbol:string })
+function HieroPair({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictType })
 {
     const hiero = hieroglyph_table[symbol];
     if (!hiero) {
@@ -76,6 +78,8 @@ function HieroPair({ symbol }: { symbol:string })
             <div className="HieroPair">???: { symbol }</div>
         );
     }
+
+    let result = hieroDict[symbol] || '???';
 
     let ells: JSX.Element[] = [];
 
@@ -94,6 +98,7 @@ function HieroPair({ symbol }: { symbol:string })
     return (
         <div className="HieroPair">
             <div className="Hiero">{ ells }</div>
+            <div className="Def">{ result }</div>
         </div>
     )
 }

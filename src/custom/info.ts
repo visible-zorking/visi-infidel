@@ -26,6 +26,8 @@ export const sourcefile_presentation_list: string[] = [
     'crufty.zil',
 ];
 
+export type HieroDictType = { [key:string]: string };
+
 export const hieroglyph_table: { [key:string]: string[] } = {
     'bang':               [ '!' ],
     'bangatbang':         [ '!@!' ],
