@@ -32,7 +32,7 @@ export function update_translation_list(ev: Event)
     if (translation_list.length && translation_list[translation_list.length-1].key == key) 
 	return;
 
-    translation_list.push({ key: key, hieros: message });
+    translation_list = [ ...translation_list, { key: key, hieros: message } ];
 
     if (translation_list.length > MAX_LIST)
         translation_list = translation_list.slice(translation_list.length - MAX_LIST);
