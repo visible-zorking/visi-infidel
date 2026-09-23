@@ -41,6 +41,15 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'hash':               [ '#' ],
     'hashdot':            [ '#.' ],
     'gtdotdotdot':        [ '>...' ],
+    'ltdotgt':            [ '<.>' ],
+    'ltcolgt':            [ '<:>' ],
+    'ltcoldotgt':         [ '<:.>' ],
+    'ltcolcolgt':         [ '<::>' ],
+    'ltcolcoldotgt':      [ '<::.>' ],
+    'ltcolcolcolgt':      [ '<:::>' ],
+    'ltcolcolcoldotgt':   [ '<:::.>' ],
+    'ltcolcolcolcolgt':   [ '<::::>' ],
+    'ltcolcolcolcoldotgt': [ '<::::.>' ],
     'openopencloseclose': [ '(())' ],
 };
 
@@ -51,6 +60,29 @@ const translation_table = [
     { addr: 63326, text: 'dashgt hashdot bangdashbang dash hash bangdashbang fw' },
     // central-room
     { addr: 22997, text: 'dotdotdotgt dashdot gtdotdotdot hash bang bangdashdashbang nl fw dotdotdotgt fw hash bangatbang' },
+    // south-center
+    { addr: 23137, text: 'ltdotgt ltcolgt ltcoldotgt nl ltcolcolgt ltcolcoldotgt ltcolcolcolgt nl ltcolcolcoldotgt ltcolcolcolcolgt ltcolcolcolcoldotgt' },
+    // bricks
+    { addr: 85034, text: 'ltdotgt' },
+    { addr: 85114, text: 'ltcolgt' },
+    { addr: 85106, text: 'ltcoldotgt' },
+    { addr: 85098, text: 'ltcolcolgt' },
+    { addr: 85088, text: 'ltcolcoldotgt' },
+    { addr: 85078, text: 'ltcolcolcolgt' },
+    { addr: 85066, text: 'ltcolcolcoldotgt' },
+    { addr: 85054, text: 'ltcolcolcolcolgt' },
+    { addr: 85042, text: 'ltcolcolcolcoldotgt' },
+    { addr: 61304, text: 'ltdotgt' },
+    { addr: 61328, text: 'ltcolgt' },
+    { addr: 61352, text: 'ltcoldotgt' },
+    { addr: 61389, text: 'ltcolcolgt' },
+    { addr: 61415, text: 'ltcolcoldotgt' },
+    { addr: 61441, text: 'ltcolcolcolgt' },
+    { addr: 61478, text: 'ltcolcolcoldotgt' },
+    { addr: 61506, text: 'ltcolcolcolcolgt' },
+    { addr: 61534, text: 'ltcolcolcolcoldotgt' },
+    { addr: 61369, text: 'nl' },
+    { addr: 61460, text: 'nl' },
 ];
 
 export type Inscription = {
