@@ -136,7 +136,20 @@ function VarShowGridLoc({ value }: { value:number })
     let xpos = (value + 2023) % 50;
     let ypos = Math.floor((value + 2023 - xpos) / 50) - 4;
 
+    xpos *= 2;
+    ypos *= 2;
+
+    let xstr;
+    let ystr;
+    
+    if (xpos >= 74) 
+        xstr = '32\u00B013\u2019'+(xpos-73)+'\u201D';
+    else if (xpos >= 14) 
+        xstr = '32\u00B012\u2019'+(xpos-13)+'\u201D';
+    else 
+        xstr = '32\u00B011\u2019'+(xpos+47)+'\u201D';
+
     return (
-        <span>{ value }({ xpos },{ ypos })</span>
+        <span>{ value }({ xstr },{ ypos })</span>
     );
 }
