@@ -73,7 +73,11 @@ export function global_value_display(tag: string, value: number, glo: GlobalData
         return (
             <VarShowObject value={ value } />
         )
-        
+
+    case 'GRIDLOC':
+        return (
+            <VarShowGridLoc value={ value } />
+        )
     }
     
     return null;
@@ -81,6 +85,14 @@ export function global_value_display(tag: string, value: number, glo: GlobalData
 
 export function property_value_display(tag: string, values: number[]) : JSX.Element|null
 {
+    switch (tag) {
+        
+    case 'GRIDLOC':
+        return (
+            <VarShowGridLoc value={ values[0]*0x100+values[1] } />
+        );
+    }
+    
     return null;
 }
 
@@ -103,8 +115,28 @@ export function stack_call_arg_display(tag: string, value: number) : JSX.Element
         return (
             <ArgShowObject value={ value } />
         )
+    
+    case 'GRIDLOC':
+        return (
+            <VarShowGridLoc value={ value } />
+        )
     }
 
     return null;
 }
 
+function VarShowGridLoc({ value }: { value:number })
+{
+    if (value == 0) {
+        return (
+            <span>{ value }(?,?)</span>
+        );
+    }
+    
+    let xpos = (value + 2000) % 50;
+    let ypos = Math.floor((value + 2000 - xpos) / 50);
+
+    return (
+        <span>{ value }({ xpos },{ ypos })</span>
+    );
+}
