@@ -42,6 +42,14 @@ p.Hiero {
     padding: 2px 4px;
 }
 
+.TranslatePage hr {
+    border: none;
+    height: 1px;
+    background: #AAA;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
 .TranslationTable {
     margin-left: auto;
     margin-right: auto;
@@ -60,4 +68,9 @@ p.Hiero {
 .HieroPair {
     display: inline-block;
     margin: 4px;
+}
+
+.HieroPair .Hiero {
+    text-align: center;
+    padding: 2px 4px;
 }
