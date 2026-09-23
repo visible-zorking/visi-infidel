@@ -133,8 +133,8 @@ function VarShowGridLoc({ value }: { value:number })
         );
     }
     
-    let xpos = (value + 2000) % 50;
-    let ypos = Math.floor((value + 2000 - xpos) / 50);
+    let xpos = (value + 2023) % 50;
+    let ypos = Math.floor((value + 2023 - xpos) / 50) - 4;
 
     return (
         <span>{ value }({ xpos },{ ypos })</span>
