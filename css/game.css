@@ -74,3 +74,8 @@ p.Hiero {
     text-align: center;
     padding: 2px 4px;
 }
+
+.HieroPair .Def {
+    text-align: center;
+    font-weight: bold;
+}
