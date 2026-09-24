@@ -25,12 +25,12 @@
      inkscape:document-units="px"
      showgrid="true"
      inkscape:zoom="1.4142136"
-     inkscape:cx="558.2608"
-     inkscape:cy="311.12698"
+     inkscape:cx="568.1603"
+     inkscape:cy="289.91378"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
-     inkscape:window-x="107"
-     inkscape:window-y="88"
+     inkscape:window-x="106"
+     inkscape:window-y="87"
      inkscape:window-maximized="0"
      inkscape:current-layer="connlayer"
      showguides="false">
@@ -110,13 +110,18 @@
        id="path12" />
     <path
        style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
-       d="M 103.1875,55.562502 V 121.70834"
-       id="path48" />
+       d="m 103.1875,55.562502 0,89.958338"
+       id="path48"
+       sodipodi:nodetypes="cc" />
     <path
        style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
        d="m 50.270831,100.54167 76.729159,0"
        id="path49"
        sodipodi:nodetypes="cc" />
+    <path
+       style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
+       d="M 42.33333,74.083338 H 63.499997"
+       id="path50" />
   </g>
   <g
      inkscape:label="Rooms"
@@ -124,7 +129,7 @@
      id="roomlayer"
      style="display:inline">
     <rect
-       id="r-west-fork"
+       id="r-p4"
        width="21.166666"
        height="15.875001"
        x="60.85416"
@@ -132,7 +137,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="r-shack-east"
+       id="r-p1"
        width="21.166666"
        height="15.875001"
        x="60.854164"
@@ -140,7 +145,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect1"
+       id="r-p6"
        width="21.166666"
        height="15.875001"
        x="60.854164"
@@ -148,7 +153,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect2"
+       id="r-fire"
        width="21.166666"
        height="15.875001"
        x="92.604156"
@@ -156,7 +161,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect3"
+       id="r-p2"
        width="21.166666"
        height="15.875001"
        x="92.604164"
@@ -164,7 +169,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect4"
+       id="r-p7"
        width="21.166666"
        height="15.875001"
        x="92.604164"
@@ -172,7 +177,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect5"
+       id="r-p5"
        width="21.166666"
        height="15.875001"
        x="124.35416"
@@ -180,7 +185,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect6"
+       id="r-p3"
        width="21.166666"
        height="15.875001"
        x="124.35416"
@@ -188,7 +193,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect7"
+       id="r-p8"
        width="21.166666"
        height="15.875001"
        x="124.35416"
@@ -196,7 +201,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect14"
+       id="r-river-bank"
        width="21.166666"
        height="15.875001"
        x="23.8125"
@@ -204,7 +209,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect15"
+       id="r-supply-tent"
        width="21.166666"
        height="15.875001"
        x="31.75"
@@ -212,11 +217,19 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect16"
+       id="r-tent"
        width="21.166666"
        height="15.875001"
        x="92.604164"
        y="42.333336"
+       ry="2.6458292"
+       style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
+    <rect
+       id="r-tent2"
+       width="21.166666"
+       height="15.875001"
+       x="92.604164"
+       y="142.87502"
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
   </g>
@@ -234,8 +247,7 @@
      inkscape:groupmode="layer"
      id="labellayer"
      inkscape:label="Labels"
-     style="display:inline"
-     sodipodi:insensitive="true">
+     style="display:inline">
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.3;font-family:Lato;-inkscape-font-specification:'Lato Bold';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:center;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:middle;white-space:normal;display:inline;vector-effect:none;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;marker-end:url(#marker46);paint-order:stroke fill markers"
@@ -428,5 +440,21 @@
          x="34.395832"
          y="78.528328"
          id="tspan38">Bank</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.3;font-family:Lato;-inkscape-font-specification:'Lato Bold';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:center;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:middle;white-space:normal;display:inline;vector-effect:none;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;marker-end:url(#marker46);paint-order:stroke fill markers"
+       x="103.18749"
+       y="149.75417"
+       id="text50"><tspan
+         sodipodi:role="line"
+         style="stroke-width:1"
+         x="103.18749"
+         y="149.75417"
+         id="tspan49">Work</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:1"
+         x="103.18749"
+         y="155.25749"
+         id="tspan50">Tent</tspan></text>
   </g>
 </svg>
