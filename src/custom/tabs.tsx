@@ -20,7 +20,7 @@ import { TranslatePage } from './translate';
 const tab_list = [
     [ 'activity', 'Activity' ],
     [ 'objtree', 'World' ],
-    //[ 'map', 'Map' ],
+    [ 'map', 'Map' ],
     [ 'globals', 'State' ],
     [ 'timers', 'Timers' ],
     [ 'grammar', 'Grammar' ],
@@ -73,11 +73,9 @@ export function TabbedPane()
     case 'activity':
         tabcontent = <CallActivity />;
         break;
-    /*
     case 'map':
-        tabcontent = <GameMap mobiles={ mobiles } />;
+        tabcontent = <GameMap />;
         break;
-    */
     case 'globals':
         tabcontent = <GlobalState />;
         break;
