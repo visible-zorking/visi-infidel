@@ -50,6 +50,13 @@ p.Hiero {
     margin-right: 40px;
 }
 
+.TranslatePage a.Internal {
+    color: #A40;
+}
+.DarkTheme .TranslatePage a.Internal {
+    color: #F99;
+}
+
 .TranslationTable {
     margin-left: auto;
     margin-right: auto;
