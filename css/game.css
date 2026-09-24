@@ -107,6 +107,7 @@ p.Hiero {
     
     display: flex;
     flex-direction: row;
+    align-items: center;
 }
 
 .HieroEditor .HieroDefSymbol {
@@ -122,4 +123,13 @@ p.Hiero {
 
 .HieroEditor .HieroDefInput {
     flex: 1 1 auto;
+
+    font-family: "Lato";
+    font-size: 14px;
+
+    background-color: #F8F8F8;
+    color: black;
+    padding: 4px 8px 4px 8px;
+    border: 1px solid #888;
+    border-radius: 4px;
 }
