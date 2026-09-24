@@ -4,19 +4,6 @@ import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from 
 
 import { translation_addrs, HieroDictType } from './info';
 
-let hiero_dict: HieroDictType = {
-    'hash': 'the',
-    'hashdot': 'this',
-    'colcol': 'and',
-    'openopencloseclose': 'all',
-    'bangatbang': 'queen',
-    'dash': 'lies',
-    'fw': 'to',
-    'dashgt': 'through',
-    'bangdashbang': 'door',
-    'fwfwbkbk': 'treasures',
-};
-
 export type TranslationEntry = {
     key: string,
     hieros: string[],
@@ -56,11 +43,6 @@ export function update_translation_list(ev: Event)
 export function get_translation_list(): TranslationEntry[]
 {
     return translation_list;
-}
-
-export function get_hiero_dict(): HieroDictType
-{
-    return hiero_dict;
 }
 
 export function show_commentary_hook(topic: string, engine: GnustoEngine): string|null

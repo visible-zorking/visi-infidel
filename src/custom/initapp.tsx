@@ -7,6 +7,7 @@ import { default_prefs, get_cookie_prefs, set_body_pref_theme, set_body_pref_arr
 import { set_runner } from '../visi/combuild';
 import { VisiZorkApp, AppContext, set_app_context } from '../visi/main';
 
+import { init_hiero_dict } from './info';
 import { update_translation_list } from './modgame';
 
 let runner: GnustoRunner;
@@ -33,6 +34,8 @@ export function init(runnerref: any)
     initprefs = get_cookie_prefs();
     set_body_pref_arrange(initprefs.arrange);
     set_body_pref_theme(initprefs.theme);
+
+    init_hiero_dict();
 
     let launchtoken: string|undefined;
     if (window.location.hash && window.location.hash.length > 1) {

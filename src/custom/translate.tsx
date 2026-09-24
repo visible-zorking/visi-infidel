@@ -2,11 +2,11 @@ import React from 'react';
 import { useState, useEffect, useLayoutEffect, useRef } from 'react';
 
 import { TranslationEntry } from './modgame';
-import { get_translation_list, get_hiero_dict } from './modgame';
+import { get_translation_list } from './modgame';
 import { Commentary } from '../visi/widgets';
 import { check_commentary } from '../visi/combuild';
 
-import { hieroglyph_table, HieroDictType } from './info';
+import { hieroglyph_table, get_hiero_dict, HieroDictType } from './info';
 
 export function TranslatePage()
 {

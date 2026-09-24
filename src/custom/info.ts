@@ -28,6 +28,53 @@ export const sourcefile_presentation_list: string[] = [
 
 export type HieroDictType = { [key:string]: string };
 
+const initial_hiero_dict: HieroDictType = {
+    'hash': 'the',
+    'hashdot': 'this',
+    'colcol': 'and',
+    'openopencloseclose': 'all',
+    'bangatbang': 'queen',
+    'dash': 'lies',
+    'fw': 'to',
+    'dashgt': 'through',
+    'bangdashbang': 'door',
+    'fwfwbkbk': 'treasures',
+};
+
+let hiero_dict: HieroDictType = {}
+
+export function init_hiero_dict()
+{
+    let res: HieroDictType|null = null;
+    
+    try {
+        let val = window.localStorage['infidel_hiero_dict'];
+        if (val) {
+            res = JSON.parse(val);
+        }
+    }
+    catch (ex) {}
+
+    if (res) {
+        hiero_dict = { ...res };
+    }
+    else {
+        hiero_dict = { ...initial_hiero_dict };
+    }
+}
+
+export function get_hiero_dict(): HieroDictType
+{
+    return hiero_dict;
+}
+
+export function update_hiero_dict(key: string, val: string): HieroDictType
+{
+    hiero_dict = { ...hiero_dict, key: val };
+    window.localStorage['infidel_hiero_dict'] = JSON.stringify(hiero_dict);
+    return hiero_dict;
+}
+
 export const hieroglyph_table: { [key:string]: string[] } = {
     'bang':               [ '!' ],
     'bangatbang':         [ '!@!' ],
