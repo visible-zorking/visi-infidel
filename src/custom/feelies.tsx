@@ -17,13 +17,13 @@ export function FeeliesPage()
                 <p>
                     The map locates your encampment near the Nile. The
                     firepit at the center of camp is at
-                    24&#xB0; 11&#x2019; 5&#x201D; N,
+                    24&#xB0; 11&#x2019; 5&#x201D; N by
                     32&#xB0; 12&#x2019; 37&#x201D; E.
                 </p>
                 <p>
                     An <code>X</code> labelled
                     &#x201C;Hieroglyphic cube found here&#x201D; is at
-                    24&#xB0; 11&#x2019; 3&#x201D; N,
+                    24&#xB0; 11&#x2019; 3&#x201D; N by
                     32&#xB0; 12&#x2019; 43&#x201D; E.
                 </p>
                 <FeelieLink url={ 'map.jpeg' } width={ 250 } height={ 206 } text={ 'The map' } />

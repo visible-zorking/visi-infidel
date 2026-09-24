@@ -129,7 +129,7 @@ function VarShowGridLoc({ value }: { value:number })
 {
     if (value == 0) {
         return (
-            <span>{ value }(?,?)</span>
+            <span>{ value }=<i>?&#xD7;?</i></span>
         );
     }
     
@@ -149,7 +149,9 @@ function VarShowGridLoc({ value }: { value:number })
     else 
         xstr = '32\u00B011\u2019'+(xpos+47)+'\u201D';
 
+    ystr = '24\u00B011\u2019'+(105-ypos)+'\u201D';
+    
     return (
-        <span>{ value }({ xstr },{ ypos })</span>
+        <span>{ value }=<i>{ ystr }&#xD7;{ xstr }</i></span>
     );
 }
