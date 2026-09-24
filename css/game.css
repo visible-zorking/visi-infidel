@@ -42,6 +42,9 @@ p.Hiero {
     padding: 2px 4px;
 }
 
+.TranslatePageHolder {
+}
+
 .TranslatePage hr {
     border: none;
     height: 1px;
@@ -72,6 +75,11 @@ p.Hiero {
     padding: 2px 4px;
 }
 
+.Translation {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
 .HieroPair {
     display: inline-block;
     margin: 4px;
@@ -85,4 +93,33 @@ p.Hiero {
 .HieroPair .Def {
     text-align: center;
     font-weight: bold;
+}
+
+.HieroEditor {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    top: 70px;
+    background-color: #FFE8D8;
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding: 10px 20px;
+    
+    display: flex;
+    flex-direction: row;
+}
+
+.HieroEditor .HieroDefSymbol {
+    font-family: "Courier Prime";
+    white-space: pre-wrap;
+    font-size: 110%;
+
+    flex: 0 0 auto;
+    min-width: 25%;
+    text-align: right;
+    padding-right: 20px;
+}
+
+.HieroEditor .HieroDefInput {
+    flex: 1 1 auto;
 }

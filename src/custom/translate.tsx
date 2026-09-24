@@ -66,6 +66,8 @@ export function TranslatePage()
     }
     
     return (
+        <>
+            <HieroEditor />
         <div className="ScrollContent" ref={ noderef }>
             <div className="TranslatePage">
                 <p>
@@ -84,6 +86,7 @@ export function TranslatePage()
                 <p>&nbsp;</p>
             </div>
         </div>
+        </>
     );
 }
 
@@ -120,5 +123,25 @@ function HieroPair({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictTy
     )
 }
 
+function HieroEditor()
+{
+    let inputref = useRefInput();
+
+    function evhan_change(ev: ChangeEv) {
+        if (inputref.current) {
+            console.log('###', inputref.current.value)
+        }
+    }
+    
+    return (
+        <div className="HieroEditor">
+            <div className="HieroDefSymbol">!@!</div>
+            <input className="HieroDefInput" ref={ inputref } onChange={ evhan_change } />
+        </div>
+    );
+}
+
+type ChangeEv = React.ChangeEvent<HTMLInputElement>;
+const useRefInput = () => useRef<HTMLInputElement>(null);
 const useRefDiv = () => useRef<HTMLDivElement>(null);
 
