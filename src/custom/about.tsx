@@ -145,6 +145,15 @@ export function AboutPage()
                     crucial but still fun to read.
                     The Feelies tab contains links to these documents.
                 </p>
+                <p>
+                    The
+                    {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'hiero') }>Hieroglyphs</a>{' '}
+                    tab displays a running list of all the hieroglyphic
+                    inscriptions that you encounter. Translations are
+                    supplied for those symbols listed on that rubbing
+                    (see <a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>).
+                    All other symbols are yours to figure out!
+                </p>
                 <h2>About this release</h2>
                 <p>
                     <i>Infidel</i> was originally released in 1983.

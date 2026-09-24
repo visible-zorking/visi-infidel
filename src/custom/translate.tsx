@@ -1,8 +1,10 @@
 import React from 'react';
-import { useState, useEffect, useLayoutEffect, useRef } from 'react';
+import { useState, useContext, useEffect, useLayoutEffect, useRef } from 'react';
 
 import { TranslationEntry } from './modgame';
 import { get_translation_list } from './modgame';
+
+import { ReactCtx } from '../visi/context';
 import { Commentary } from '../visi/widgets';
 import { check_commentary } from '../visi/combuild';
 
@@ -15,6 +17,8 @@ export function TranslatePage()
     
     let noderef = useRefDiv();
 
+    let rctx = useContext(ReactCtx);
+    
     useEffect(() => {
         function evhan_list(ev: Event) {
             let list: TranslationEntry[] = (ev as CustomEvent).detail;
@@ -56,11 +60,24 @@ export function TranslatePage()
         );
     });
     
+    function evhan_click_tab(ev: React.MouseEvent<HTMLAnchorElement, MouseEvent>, tab: string) {
+        ev.preventDefault();
+        rctx.setTab(tab);
+    }
+    
     return (
         <div className="ScrollContent" ref={ noderef }>
             <div className="TranslatePage">
                 <p>
-                    EXPLANATION
+                    This tab shows all the hieroglyphic inscriptions that
+                    you encounter, along with their translation.
+                    But I&#x2019;m not giving anything away! You initially
+                    know only the symbols that are translated on the
+                    cube rubbing. (See the 
+                    {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>{' '}
+                    tab.) All other translations must be supplied by you.
+                    Click on any symbol and type your best guess at its
+                    meaning. Good luck!
                 </p>
                 <hr/>
                 { ells }
