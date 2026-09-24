@@ -66,27 +66,27 @@ export function TranslatePage()
     }
     
     return (
-        <>
+        <div className="TranslateScrollContentHolder">
             <HieroEditor />
-        <div className="ScrollContent" ref={ noderef }>
-            <div className="TranslatePage">
-                <p>
-                    This tab shows all the hieroglyphic inscriptions that
-                    you encounter, along with their translation.
-                    But I&#x2019;m not giving anything away! You initially
-                    know only the symbols that are translated on the
-                    cube rubbing. (See the 
-                    {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>{' '}
-                    tab.) All other translations must be supplied by you.
-                    Click on any symbol and type your best guess at its
-                    meaning. Good luck!
-                </p>
-                <hr/>
-                { ells }
-                <p>&nbsp;</p>
+            <div className="ScrollContent" ref={ noderef }>
+                <div className="TranslatePage">
+                    <p>
+                        This tab shows all the hieroglyphic inscriptions that
+                        you encounter, along with their translation.
+                        But I&#x2019;m not giving anything away! You initially
+                        know only the symbols that are translated on the
+                        cube rubbing. (See the 
+                        {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'feelies') }>Feelies</a>{' '}
+                        tab.) All other translations must be supplied by you.
+                        Click on any symbol and type your best guess at its
+                        meaning. Good luck!
+                    </p>
+                    <hr/>
+                    { ells }
+                    <p>&nbsp;</p>
+                </div>
             </div>
         </div>
-        </>
     );
 }
 
@@ -136,7 +136,7 @@ function HieroEditor()
     return (
         <div className="HieroEditor">
             <div className="HieroDefSymbol">!@!</div>
-            <input className="HieroDefInput" ref={ inputref } onChange={ evhan_change } />
+            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } />
         </div>
     );
 }

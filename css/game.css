@@ -42,7 +42,14 @@ p.Hiero {
     padding: 2px 4px;
 }
 
-.TranslatePageHolder {
+.TabContent {
+    position: relative;
+}
+
+.TranslateScrollContentHolder {
+    position: absolute;
+    width: 100%;
+    height: 100%;
 }
 
 .TranslatePage hr {
@@ -97,13 +104,16 @@ p.Hiero {
 
 .HieroEditor {
     position: absolute;
-    left: 20px;
-    right: 20px;
-    top: 70px;
+    left: 40px;
+    right: 40px;
+    top: 20px;
     background-color: #FFE8D8;
+    border: 2px solid #B98;
     border-radius: 8px;
     box-sizing: border-box;
     padding: 10px 20px;
+    
+    box-shadow: 0px 2px 4px 2px #0004, -4px 4px 4px 2px #FFF;
     
     display: flex;
     flex-direction: row;
