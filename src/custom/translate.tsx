@@ -8,7 +8,7 @@ import { ReactCtx } from '../visi/context';
 import { Commentary } from '../visi/widgets';
 import { check_commentary } from '../visi/combuild';
 
-import { hieroglyph_table, get_hiero_dict, HieroDictType } from './info';
+import { hieroglyph_table, get_initial_hiero_dict, get_hiero_dict, update_hiero_dict, HieroDictType } from './info';
 
 export function TranslatePage()
 {
@@ -75,8 +75,18 @@ export function TranslatePage()
     }
     
     function evhan_editor_enter(val: string) {
-        console.log('### enter', editingSymbol, val);
         setEditingSymbol('');
+        if (editingSymbol != '') {
+            val = val.trim();
+            const init_dict = get_initial_hiero_dict();
+            if (val == '' && init_dict[editingSymbol]) {
+                val = init_dict[editingSymbol];
+            }
+            if (hieroDict[editingSymbol] != val) {
+                let newdict = update_hiero_dict(editingSymbol, val);
+                setHieroDict(newdict);
+            }
+        }
     }
     
     return (
