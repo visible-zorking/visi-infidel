@@ -70,10 +70,14 @@ export function TranslatePage()
         console.log('### click', symbol);
         setEditingSymbol(symbol);
     }
+
+    function evhan_editor_blur() {
+        setEditingSymbol('');
+    }
     
     return (
         <div className="TranslateScrollContentHolder">
-            <HieroEditor symbol={ editingSymbol } hieroDict={ hieroDict } />
+            <HieroEditor symbol={ editingSymbol } hieroDict={ hieroDict } onBlur={ evhan_editor_blur } />
             <div className="ScrollContent" ref={ noderef }>
                 <div className="TranslatePage">
                     <p>
@@ -134,7 +138,7 @@ function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:Hi
     )
 }
 
-function HieroEditor({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictType })
+function HieroEditor({ symbol, hieroDict, onBlur }: { symbol:string, hieroDict:HieroDictType, onBlur:()=>void })
 {
     if (symbol == '') {
         return null;
@@ -159,11 +163,11 @@ function HieroEditor({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDict
             console.log('###', inputref.current.value)
         }
     }
-    
+
     return (
         <div className="HieroEditor">
             <div className="HieroDefSymbol">!@!</div>
-            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } defaultValue={ text } />
+            <input className="HieroDefInput" placeholder="???" ref={ inputref } onBlur={ onBlur } onChange={ evhan_change } defaultValue={ text } />
         </div>
     );
 }
