@@ -144,6 +144,16 @@ function HieroEditor({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDict
     
     let inputref = useRefInput();
 
+    useLayoutEffect(() => {
+        if (inputref.current) {
+            let nod = inputref.current;
+            nod.value = hieroDict[symbol] || '';
+            nod.focus();
+            nod.select();
+            console.log('### focusing for', symbol);
+        }
+    }, [ symbol ]);
+    
     function evhan_change(ev: ChangeEv) {
         if (inputref.current) {
             console.log('###', inputref.current.value)
@@ -153,7 +163,7 @@ function HieroEditor({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDict
     return (
         <div className="HieroEditor">
             <div className="HieroDefSymbol">!@!</div>
-            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } value={ text } />
+            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } defaultValue={ text } />
         </div>
     );
 }
