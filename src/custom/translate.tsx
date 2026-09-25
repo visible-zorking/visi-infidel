@@ -100,16 +100,14 @@ export function TranslatePage()
     );
 }
 
-function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:HieroDictType, onClick:(sym:string)=>void })
+function HieroSymbol({ symbol }: { symbol:string })
 {
     const hiero = hieroglyph_table[symbol];
     if (!hiero) {
         return (
-            <div className="HieroPair">???: { symbol }</div>
+            <span>?{ symbol }?</span>
         );
     }
-
-    let result = hieroDict[symbol] || '???';
 
     let ells: JSX.Element[] = [];
 
@@ -124,7 +122,16 @@ function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:Hi
             <span key={ counter++ }>{ val }</span>
         );
     }
-    
+
+    return (
+        <span>{ ells }</span>
+    );
+}
+
+function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:HieroDictType, onClick:(sym:string)=>void })
+{
+    let result = hieroDict[symbol] || '???';
+
     function evhan_click_pair(ev: React.MouseEvent<HTMLDivElement, MouseEvent>) {
         ev.preventDefault();
         onClick(symbol);
@@ -132,7 +139,7 @@ function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:Hi
     
     return (
         <div className="HieroPair" onClick={ evhan_click_pair }>
-            <div className="Hiero">{ ells }</div>
+            <div className="Hiero"><HieroSymbol symbol={ symbol } /></div>
             <div className="Def">{ result }</div>
         </div>
     )
@@ -166,7 +173,7 @@ function HieroEditor({ symbol, hieroDict, onBlur }: { symbol:string, hieroDict:H
 
     return (
         <div className="HieroEditor">
-            <div className="HieroDefSymbol">!@!</div>
+            <div className="HieroDefSymbol"><HieroSymbol symbol={ symbol } /></div>
             <input className="HieroDefInput" placeholder="???" ref={ inputref } onBlur={ onBlur } onChange={ evhan_change } defaultValue={ text } />
         </div>
     );
