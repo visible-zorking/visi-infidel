@@ -67,7 +67,6 @@ export function TranslatePage()
     }
 
     function evhan_click_pair(symbol: string) {
-        console.log('### click', symbol);
         setEditingSymbol(symbol);
     }
 
@@ -75,9 +74,14 @@ export function TranslatePage()
         setEditingSymbol('');
     }
     
+    function evhan_editor_enter(val: string) {
+        console.log('### enter', editingSymbol, val);
+        setEditingSymbol('');
+    }
+    
     return (
         <div className="TranslateScrollContentHolder">
-            <HieroEditor symbol={ editingSymbol } hieroDict={ hieroDict } onBlur={ evhan_editor_blur } />
+            <HieroEditor symbol={ editingSymbol } hieroDict={ hieroDict } onBlur={ evhan_editor_blur } onEnter={ evhan_editor_enter } />
             <div className="ScrollContent" ref={ noderef }>
                 <div className="TranslatePage">
                     <p>
@@ -145,7 +149,7 @@ function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:Hi
     )
 }
 
-function HieroEditor({ symbol, hieroDict, onBlur }: { symbol:string, hieroDict:HieroDictType, onBlur:()=>void })
+function HieroEditor({ symbol, hieroDict, onBlur, onEnter }: { symbol:string, hieroDict:HieroDictType, onBlur:()=>void, onEnter:(val:string)=>void })
 {
     if (symbol == '') {
         return null;
@@ -161,20 +165,22 @@ function HieroEditor({ symbol, hieroDict, onBlur }: { symbol:string, hieroDict:H
             nod.value = hieroDict[symbol] || '';
             nod.focus();
             nod.select();
-            console.log('### focusing for', symbol);
         }
     }, [ symbol ]);
     
-    function evhan_change(ev: ChangeEv) {
+    function evhan_keypress(ev: React.KeyboardEvent<HTMLInputElement>) {
         if (inputref.current) {
-            console.log('###', inputref.current.value)
+            if (ev.key == 'Enter') {
+                ev.preventDefault();
+                onEnter(inputref.current.value);
+            }
         }
     }
 
     return (
         <div className="HieroEditor">
             <div className="HieroDefSymbol"><HieroSymbol symbol={ symbol } /></div>
-            <input className="HieroDefInput" placeholder="???" ref={ inputref } onBlur={ onBlur } onChange={ evhan_change } defaultValue={ text } />
+            <input className="HieroDefInput" placeholder="???" ref={ inputref } onBlur={ onBlur } onKeyPress={ evhan_keypress } defaultValue={ text } />
         </div>
     );
 }
