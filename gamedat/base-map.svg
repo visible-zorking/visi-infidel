@@ -25,8 +25,8 @@
      inkscape:document-units="px"
      showgrid="true"
      inkscape:zoom="1"
-     inkscape:cx="1246.5"
-     inkscape:cy="1646"
+     inkscape:cx="1272.5"
+     inkscape:cy="760"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
      inkscape:window-x="104"
@@ -419,7 +419,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect30"
+       id="r-chamber-of-ra"
        width="21.166666"
        height="15.875001"
        x="404.8125"
@@ -427,7 +427,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect31"
+       id="r-central-room"
        width="15.874998"
        height="15.875"
        x="407.45831"
@@ -435,7 +435,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect32"
+       id="r-north-center"
        width="15.874998"
        height="15.875011"
        x="407.45831"
@@ -443,7 +443,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect33"
+       id="r-south-center"
        width="15.874998"
        height="15.875011"
        x="407.45831"
@@ -451,7 +451,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect34"
+       id="r-ne-bend"
        width="15.874998"
        height="15.875011"
        x="431.27081"
@@ -459,7 +459,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect35"
+       id="r-landing-one"
        width="15.874998"
        height="15.875011"
        x="431.27081"
@@ -467,7 +467,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect37"
+       id="r-sw-bend"
        width="15.874998"
        height="15.875011"
        x="383.64581"
@@ -475,7 +475,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect38"
+       id="r-landing-three"
        width="15.874998"
        height="15.875011"
        x="383.64581"
@@ -483,7 +483,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect39"
+       id="r-nw-bend"
        width="15.874998"
        height="15.875011"
        x="383.64581"
@@ -491,7 +491,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect40"
+       id="r-secret-passage"
        width="21.166666"
        height="15.875001"
        x="444.5"
@@ -499,7 +499,15 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect41"
+       id="r-top-of-stairs"
+       width="21.166666"
+       height="15.875001"
+       x="505.35413"
+       y="206.37502"
+       ry="2.6458292"
+       style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
+    <rect
+       id="r-stairs-bottom"
        width="21.166666"
        height="15.875001"
        x="476.24997"
@@ -507,7 +515,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect42"
+       id="r-east-end-of-passage"
        width="21.166666"
        height="15.875001"
        x="447.14581"
@@ -515,15 +523,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect43"
-       width="21.166666"
-       height="15.875001"
-       x="418.04166"
-       y="224.89584"
-       ry="2.6458292"
-       style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
-    <rect
-       id="rect44"
+       id="r-west-end-of-passage"
        width="21.166666"
        height="15.875001"
        x="388.9375"
@@ -531,7 +531,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect45"
+       id="r-mid-antechamber"
        width="21.166666"
        height="15.875001"
        x="359.83331"
@@ -539,7 +539,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect46"
+       id="r-south-antechamber"
        width="21.166666"
        height="15.875001"
        x="359.83331"
@@ -547,7 +547,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect47"
+       id="r-annex"
        width="21.166666"
        height="15.875001"
        x="330.72916"
@@ -555,7 +555,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect48"
+       id="r-north-antechamber"
        width="21.166666"
        height="15.875001"
        x="359.83331"
@@ -563,7 +563,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect49"
+       id="r-burial-chamber"
        width="21.166666"
        height="15.875001"
        x="359.83331"
@@ -571,7 +571,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect50"
+       id="r-treasury"
        width="21.166666"
        height="15.875001"
        x="388.9375"
@@ -808,6 +808,14 @@
        height="15.875011"
        x="420.68747"
        y="436.56253"
+       ry="2.6458292"
+       style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
+    <rect
+       id="r-mid-passage"
+       width="21.166666"
+       height="15.875001"
+       x="418.04166"
+       y="224.89584"
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
   </g>
