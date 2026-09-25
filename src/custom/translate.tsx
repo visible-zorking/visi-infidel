@@ -14,6 +14,7 @@ export function TranslatePage()
 {
     const [ translationList, setTranslationList ] = useState(get_translation_list());
     const [ hieroDict, setHieroDict ] = useState(get_hiero_dict());
+    const [ editingSymbol, setEditingSymbol ] = useState('');
     
     let noderef = useRefDiv();
 
@@ -49,7 +50,7 @@ export function TranslatePage()
             }
             else {
                 return (
-                    <HieroPair key={ counter++ } symbol={ sym } hieroDict={ hieroDict } />
+                    <HieroPair key={ counter++ } symbol={ sym } hieroDict={ hieroDict } onClick={ evhan_click_pair } />
                 );
             }
         });
@@ -64,10 +65,15 @@ export function TranslatePage()
         ev.preventDefault();
         rctx.setTab(tab);
     }
+
+    function evhan_click_pair(symbol: string) {
+        console.log('### click', symbol);
+        setEditingSymbol(symbol);
+    }
     
     return (
         <div className="TranslateScrollContentHolder">
-            <HieroEditor />
+            <HieroEditor symbol={ editingSymbol } hieroDict={ hieroDict } />
             <div className="ScrollContent" ref={ noderef }>
                 <div className="TranslatePage">
                     <p>
@@ -90,7 +96,7 @@ export function TranslatePage()
     );
 }
 
-function HieroPair({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictType })
+function HieroPair({ symbol, hieroDict, onClick }: { symbol:string, hieroDict:HieroDictType, onClick:(sym:string)=>void })
 {
     const hiero = hieroglyph_table[symbol];
     if (!hiero) {
@@ -115,16 +121,27 @@ function HieroPair({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictTy
         );
     }
     
+    function evhan_click_pair(ev: React.MouseEvent<HTMLDivElement, MouseEvent>) {
+        ev.preventDefault();
+        onClick(symbol);
+    }
+    
     return (
-        <div className="HieroPair">
+        <div className="HieroPair" onClick={ evhan_click_pair }>
             <div className="Hiero">{ ells }</div>
             <div className="Def">{ result }</div>
         </div>
     )
 }
 
-function HieroEditor()
+function HieroEditor({ symbol, hieroDict }: { symbol:string, hieroDict:HieroDictType })
 {
+    if (symbol == '') {
+        return null;
+    }
+
+    let text: string = hieroDict[symbol] || '';
+    
     let inputref = useRefInput();
 
     function evhan_change(ev: ChangeEv) {
@@ -136,7 +153,7 @@ function HieroEditor()
     return (
         <div className="HieroEditor">
             <div className="HieroDefSymbol">!@!</div>
-            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } />
+            <input className="HieroDefInput" placeholder="???" ref={ inputref } onChange={ evhan_change } value={ text } />
         </div>
     );
 }
