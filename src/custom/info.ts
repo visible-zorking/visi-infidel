@@ -63,6 +63,11 @@ export function init_hiero_dict()
     }
 }
 
+export function get_initial_hiero_dict(): HieroDictType
+{
+    return initial_hiero_dict;
+}
+
 export function get_hiero_dict(): HieroDictType
 {
     return hiero_dict;
@@ -70,7 +75,8 @@ export function get_hiero_dict(): HieroDictType
 
 export function update_hiero_dict(key: string, val: string): HieroDictType
 {
-    hiero_dict = { ...hiero_dict, key: val };
+    hiero_dict = { ...hiero_dict };
+    hiero_dict[key] = val;
     window.localStorage['infidel_hiero_dict'] = JSON.stringify(hiero_dict);
     return hiero_dict;
 }
