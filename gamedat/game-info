@@ -555,6 +555,7 @@ RoutineType - LIGHT-THE OBJ
 RoutineType - PROP-TO-TBL GRIDLOC
 RoutineType - TABLE-TO-DESERT GRIDLOC
 RoutineType - TBL-TO-PROP GRIDLOC
+RoutineType - TELL-ABOUT OBJ - -
 
 # Map connections that don't come directly from room properties.
 # (These are used for the "list rooms in order of closeness to you"
