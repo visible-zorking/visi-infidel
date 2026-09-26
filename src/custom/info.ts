@@ -169,23 +169,13 @@ const translation_table = [
     // rooms of gods, part 1
     { addr: 22775, text: 'closeclose fw hash' },
     // rooms of gods, part 2
-    { addr: 22792, text: 'colcol ltdashstar' },
+    { addr: 22792, text: 'colcol nl ltdashstar' },
     // rooms of gods, part 3
     { addr: 22815, text: 'eqbangeq fw star' },
     // south-antechamber
     { addr: 22545, text: 'ltdashstar hash fwbangbk opendotclose hash bangdashesbang colcol open hash bangdashesbang' },
     // north-antechamber
     { addr: 22437, text: 'ltdashstar hash fwbangbk dashoverdot hash bangeqbang colcol stardashgt hash bangbangbang' },
-    // upper symbol bit
-    { addr: 72096, text: 'nl' },
-    { addr: 72098, text: 'nl' },
-    { addr: 72100, text: 'nl' },
-    { addr: 72102, text: 'nl' }, //###
-    // lower symbol bit
-    { addr: 72096, text: 'bkoverspacedot' },
-    { addr: 72102, text: 'spacefwoverdot' },
-    { addr: 72104, text: 'spacedotoverfw' },
-    { addr: 72106, text: 'dotoverspacebk' },
     // bricks
     { addr: 85034, text: 'ltdotgt' },
     { addr: 85114, text: 'ltcolgt' },

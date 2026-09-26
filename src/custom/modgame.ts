@@ -14,15 +14,31 @@ const MAX_LIST = 40;
 
 export function update_translation_list(ev: Event)
 {
-    let detail: ZState = (ev as CustomEvent).detail;
+    let zstate: ZState = (ev as CustomEvent).detail;
 
     let message: string[] = [];
     
-    for (let addr of detail.strings) {
+    for (let addr of zstate.strings) {
         let ent = translation_addrs.get(addr);
         if (!ent)
             continue;
-        message = [ ...message, ...ent.hieros ];
+        let newls = ent.hieros;
+        if (addr == 22775) { //  ")) / #"
+            let loc = zstate.globals[0];  // HERE
+            if (loc == 137) {  // ROOM-OF-ISIS
+                newls = [ 'nl', ...newls, 'spacefwoverdot' ];
+            }
+            else if (loc == 139) {  // ROOM-OF-SELKIS
+                newls = [ 'nl', ...newls, 'spacedotoverfw' ];
+            }
+            else if (loc == 135) {  // ROOM-OF-NEITH
+                newls = [ 'nl', ...newls, 'bkoverspacedot' ];
+            }
+            else if (loc == 145) {  // ROOM-OF-NEPHTHYS
+                newls = [ 'nl', ...newls, 'dotoverspacebk' ];
+            }
+        }
+        message = [ ...message, ...newls ];
     }
 
     if (!message.length) 
