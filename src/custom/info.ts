@@ -87,9 +87,11 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'bangbangbang':       [ '!!!' ],
     'bangdashbang':       [ '!-!', '! !' ],
     'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
+    'bangstar':           [ '!*' ],
     'col':                [ ':' ],
     'colcol':             [ '::' ],
     'dash':               [ '-' ],
+    'dashbangdash':       [ '-:-' ],
     'dashclose':          [ '-)' ],
     'dashdashdashgtgt':   [ '--->>' ],
     'dashdot':            [ '-.' ],
@@ -107,6 +109,7 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'hash':               [ '#' ],
     'hashdot':            [ '#.' ],
     'gtdotdotdot':        [ '>...' ],
+    'gtstargt':           [ '>*>' ],
     'ltdotgt':            [ '<.>' ],
     'ltdotdotdot':        [ '<...' ],
     'ltcolgt':            [ '<:>' ],
@@ -122,6 +125,7 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'openopencloseclose': [ '(())' ],
     'openstarclose':      [ '(*)' ],
     'semi':               [ ';' ],
+    'starbang'  :         [ '*!' ],
     'stardashgt':         [ '*->' ],
     'starovereq':         [ '*', '=' ],
     'starstar':           [ '**' ],
@@ -144,6 +148,8 @@ const translation_table = [
     { addr: 53408, text: 'stardashgt hash bangbangbang colcol dotdotdotgt dotdash' },
     // west-end-of-passage
     { addr: 22312, text: 'ltdashstar hash fwbangbk dotoverdash hash openeq eqclose nl colcol stardashgt hash bangbangbang' },
+    // skeleton-room, silver, gold
+    { addr: 23299, text: 'dashbangdash hash bangstar colcol hash starbang colcol nl stardashgt hash bangatbang gtstargt' },
     // bricks
     { addr: 85034, text: 'ltdotgt' },
     { addr: 85114, text: 'ltcolgt' },
