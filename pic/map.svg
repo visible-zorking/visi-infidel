@@ -43,6 +43,9 @@
 }
 </style>
   <defs id="defs1">
+    <marker style="overflow:visible" id="Triangle" refX="0" refY="0" orient="auto-start-reverse" markerWidth="0.5" markerHeight="0.5" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path transform="scale(0.5)" style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt" d="M 5.77,0 -2.88,5 V -5 Z" id="path135"/>
+    </marker>
     <linearGradient id="linearGradient53">
       <stop style="stop-color:#4d4d4d;stop-opacity:1;" offset="0" id="stop53"/>
       <stop style="stop-color:#4d4d4d;stop-opacity:0;" offset="1" id="stop54"/>
@@ -146,6 +149,7 @@
     <path style="fill:none;stroke:url(#linearGradient54);stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;paint-order:stroke fill markers" d="m 182.56249,259.29168 h 7.9375 c 7.9375,0 17.77192,-7.93065 15.875,-20.6375 -1.89692,-12.70685 -25.13541,-34.39584 -64.55833,-29.36876 -39.42292,5.02708 -59.79583,50.00626 -80.962496,50.00626 l -7.9375,0" id="path52"/>
     <path style="fill:none;stroke:url(#linearGradient55);stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;paint-order:stroke fill markers;stop-color:#000000;stop-opacity:1" d="M 37.041664,259.29168 H 26.458332 c -26.458332,0 -35.6679833,48.37806 22.489582,46.56668 58.157566,-1.81139 43.656249,-46.56668 67.468746,-46.56668 l 7.9375,0" id="path53"/>
     <path style="fill:none;stroke:url(#linearGradient56);stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;paint-order:stroke fill markers" d="m 560.91664,291.04168 v -10.58333 l -5.29166,2.64583 v -2.64583 c 0,-29.10417 -159.0135,3.32635 -240.77082,13.22917 -81.75732,9.90282 -264.583329,37.04166 -264.583329,13.22916 l 0,-7.9375 -5.291666,2.64584 v -10.58334" id="path55"/>
+    <path style="fill:none;stroke:#4d4d4d;stroke-width:1.058;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;marker-end:url(#Triangle);paint-order:stroke fill markers" d="m 37.041664,254.00001 1e-6,-10.58333 -10.583333,5.29167 v -14.55209" id="path90"/>
   </g>
   <g id="roomlayer" style="display:inline">
     <rect id="r-p4" width="21.166666" height="15.875001" x="60.85416" y="92.604172" ry="2.6458292"/>
