@@ -25,15 +25,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="2"
-     inkscape:cx="1010.25"
-     inkscape:cy="543.25"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="232.28458"
+     inkscape:cy="760.49334"
      inkscape:window-width="2288"
      inkscape:window-height="1273"
-     inkscape:window-x="43"
+     inkscape:window-x="42"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="labellayer"
+     inkscape:current-layer="connlayer"
      showguides="false">
     <inkscape:grid
        id="grid1"
@@ -61,6 +61,25 @@
 </style>
   <defs
      id="defs1">
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
     <linearGradient
        id="linearGradient53"
        inkscape:collect="always">
@@ -548,6 +567,11 @@
        d="m 560.91664,291.04168 v -10.58333 l -5.29166,2.64583 v -2.64583 c 0,-29.10417 -159.0135,3.32635 -240.77082,13.22917 -81.75732,9.90282 -264.583329,37.04166 -264.583329,13.22916 l 0,-7.9375 -5.291666,2.64584 v -10.58334"
        id="path55"
        sodipodi:nodetypes="cczcccccc" />
+    <path
+       style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.058;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Triangle);paint-order:stroke fill markers"
+       d="m 37.041664,254.00001 1e-6,-10.58333 -10.583333,5.29167 v -14.55209"
+       id="path90"
+       sodipodi:nodetypes="cccc" />
   </g>
   <g
      inkscape:label="Rooms"
