@@ -550,6 +550,7 @@ RoutineType - WT? WORD PSTYPE P1TYPE
 
 RoutineType - DESERT-TO-TABLE GRIDLOC
 RoutineType - GLOBAL-IN? OBJ OBJ
+RoutineType - HOLEY OBJ
 RoutineType - JIGS-UP STR
 RoutineType - LIGHT-THE OBJ
 RoutineType - PROP-TO-TBL GRIDLOC
