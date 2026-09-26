@@ -89,6 +89,8 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'bangdashbang':       [ '!-!', '! !' ],
     'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
     'bangdashesbang':     [ ' - ', '! !', ' - ' ],
+    'banglowdashdashdashbang': [ '!   !', '!---!' ],
+    'banglowdashdashbang':     [ '!  !', '!--!' ],
     'bangstar':           [ '!*' ],
     'bkoverspacedot':     [ '\\ ', ' .' ],
     'col':                [ ':' ],
@@ -107,6 +109,7 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'dotdotdot':          [ '...' ],
     'dotoverspacebk':     [ '. ', ' \\' ],
     'dotdotdotgt':        [ '...>' ],
+    'eqovereq':           [ '=', '=' ],
     'eqoverstar':         [ '=', '*' ],
     'eqclose':            [ '=)' ],
     'eqbangeq':           [ '=!=' ],
@@ -207,9 +210,9 @@ const translation_table = [
     // scarab
     { addr: 55732, text: 'gtstargt' },
     // book cover
-    // ###
+    { addr: 56376, text: 'eqovereq' },
     // book page
-    // ###
+    { addr: 56116, text: 'ltdashstar hash eqovereq dotoverdash hash bangatbang banglowdashdashdashbang nl colcol hash gtstargt dotoverdash hash bangatbang banglowdashdashbang' },
 ];
 
 export type Inscription = {
