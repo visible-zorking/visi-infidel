@@ -85,8 +85,10 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'bang':               [ '!' ],
     'bangatbang':         [ '!@!' ],
     'bangbangbang':       [ '!!!' ],
+    'bangeqbang':         [ '!=!', '! !' ],
     'bangdashbang':       [ '!-!', '! !' ],
     'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
+    'bangdashesbang':     [ ' - ', '! !', ' - ' ],
     'bangstar':           [ '!*' ],
     'bkoverspacedot':     [ '\\ ', ' .' ],
     'col':                [ ':' ],
@@ -99,6 +101,7 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'dashdot':            [ '-.' ],
     'dasheqdash':         [ '- -', ' = ' ],
     'dashgt':             [ '->' ],
+    'dashoverdot':        [ '-', '.' ],
     'dotdash':            [ '.-' ],
     'dotoverdash':        [ '.', '-' ],
     'dotdotdot':          [ '...' ],
@@ -125,10 +128,12 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'ltcolcolcolcolgt':   [ '<::::>' ],
     'ltcolcolcolcoldotgt': [ '<::::.>' ],
     'ltdashstar':         [ '<-*' ],
+    'open':               [ '(' ],
     'openatclose':        [ '(@)' ],
     'openatatclose':      [ '(@@)' ],
     'openatatatclose':    [ '(@@@)' ],
     'openatatatatclose':  [ '(@@@@)' ],
+    'opendotclose':       [ '(.)' ],
     'openeq':             [ '(=' ],
     'openopencloseclose': [ '(())' ],
     'openstarclose':      [ '(*)' ],
@@ -168,9 +173,9 @@ const translation_table = [
     // rooms of gods, part 3
     { addr: 22815, text: 'eqbangeq fw star' },
     // south-antechamber
-    // ###
+    { addr: 22545, text: 'ltdashstar hash fwbangbk opendotclose hash bangdashesbang colcol open hash bangdashesbang' },
     // north-antechamber
-    // ###
+    { addr: 22437, text: 'ltdashstar hash fwbangbk dashoverdot hash bangeqbang colcol stardashgt hash bangbangbang' },
     // upper symbol bit
     { addr: 72096, text: 'nl' },
     { addr: 72098, text: 'nl' },
@@ -208,9 +213,9 @@ const translation_table = [
     { addr: 72070, text: 'openatatatclose' },
     { addr: 72082, text: 'openatatatatclose' },
     // beam
-    // ###
+    { addr: 60620, text: 'fwbangbk' },
     // scarab
-    // ###
+    { addr: 55732, text: 'gtstargt' },
     // book cover
     // ###
     // book page
