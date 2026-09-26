@@ -1,9 +1,18 @@
 import React from 'react';
+import { useContext } from 'react';
 
+import { ReactCtx } from '../visi/context';
 import { ExtWebLink } from './about';
 
 export function FeeliesPage()
 {
+    let rctx = useContext(ReactCtx);
+    
+    function evhan_click_tab(ev: React.MouseEvent<HTMLAnchorElement, MouseEvent>, tab: string) {
+        ev.preventDefault();
+        rctx.setTab(tab);
+    }
+    
     return (
         <div className="ScrollContent">
             <div className="FeeliesPage">
@@ -86,9 +95,16 @@ export function FeeliesPage()
                     </tr>
                 </tbody></table>
                 <p>
-                    The original looked like this:
+                    When you encounter hieroglyphics in the game, the
+                    {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'hiero') }>Hieroglyphs</a>{' '}
+                    tab will show them with these initial symbols translated.
+                    New symbols will show as &#x201C;???&#x201D;; you can
+                    enter your own translations as you figure them out.
                 </p>
-                <FeelieLink url={ 'cube.jpeg' } width={ 250 } height={ 194 } text={ 'The cube' } />
+                <p>
+                    The original rubbing looked like this:
+                </p>
+                <FeelieLink url={ 'cube.jpeg' } width={ 250 } height={ 194 } text={ 'The cube rubbing' } />
                 <h2>The journal and letter</h2>
                 <p>
                     You also began with your personal diary, as well
