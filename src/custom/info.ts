@@ -100,7 +100,9 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'dotdotdot':          [ '...' ],
     'dotdotdotgt':        [ '...>' ],
     'eqoverstar':         [ '=', '*' ],
+    'eqclose':            [ '=)' ],
     'fw':                 [ '/' ],
+    'fwbangbk':           [ '/!\\' ],
     'fwfwbkbk':           [ '//\\\\' ],
     'hash':               [ '#' ],
     'hashdot':            [ '#.' ],
@@ -115,6 +117,8 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'ltcolcolcoldotgt':   [ '<:::.>' ],
     'ltcolcolcolcolgt':   [ '<::::>' ],
     'ltcolcolcolcoldotgt': [ '<::::.>' ],
+    'ltdashstar':         [ '<-*' ],
+    'openeq':             [ '(=' ],
     'openopencloseclose': [ '(())' ],
     'openstarclose':      [ '(*)' ],
     'semi':               [ ';' ],
@@ -132,11 +136,14 @@ const translation_table = [
     { addr: 22997, text: 'dotdotdotgt dashdot gtdotdotdot hash bang bangdashdashbang nl fw dotdotdotgt fw hash bangatbang' },
     // south-center
     { addr: 23137, text: 'ltdotgt ltcolgt ltcoldotgt nl ltcolcolgt ltcolcoldotgt ltcolcolcolgt nl ltcolcolcoldotgt ltcolcolcolcolgt ltcolcolcolcoldotgt' },
-    { addr: 53408, text: 'stardashgt hash bangbangbang colcol dotdotdotgt dotdash' },
     // bend-hall
     { addr: 22867, text: 'bangatbang dotdotdotgt dotoverdash hash eqoverstar dasheqdash colcol ltdotdotdot semi nl hash starovereq' },
     // scroll
     { addr: 60937, text: 'stardashgt ltdotgt ltcoldotgt dotdotdot ltcolcoldotgt nl colcol col starstar dashdashdashgtgt dashclose openstarclose' },
+    // stairs-bottom
+    { addr: 53408, text: 'stardashgt hash bangbangbang colcol dotdotdotgt dotdash' },
+    // west-end-of-passage
+    { addr: 22312, text: 'ltdashstar hash fwbangbk dotoverdash hash openeq eqclose nl colcol stardashgt hash bangbangbang' },
     // bricks
     { addr: 85034, text: 'ltdotgt' },
     { addr: 85114, text: 'ltcolgt' },
