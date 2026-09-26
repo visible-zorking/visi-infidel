@@ -167,6 +167,10 @@ const translation_table = [
     { addr: 22792, text: 'colcol ltdashstar' },
     // rooms of gods, part 3
     { addr: 22815, text: 'eqbangeq fw star' },
+    // south-antechamber
+    // ###
+    // north-antechamber
+    // ###
     // upper symbol bit
     { addr: 72096, text: 'nl' },
     { addr: 72098, text: 'nl' },
@@ -203,6 +207,14 @@ const translation_table = [
     { addr: 72062, text: 'openatatclose' },
     { addr: 72070, text: 'openatatatclose' },
     { addr: 72082, text: 'openatatatatclose' },
+    // beam
+    // ###
+    // scarab
+    // ###
+    // book cover
+    // ###
+    // book page
+    // ###
 ];
 
 export type Inscription = {
