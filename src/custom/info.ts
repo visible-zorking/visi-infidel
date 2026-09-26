@@ -88,8 +88,10 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'bangdashbang':       [ '!-!', '! !' ],
     'bangdashdashbang':   [ '!-!', '! !', '!-!' ],
     'bangstar':           [ '!*' ],
+    'bkoverspacedot':     [ '\\ ', ' .' ],
     'col':                [ ':' ],
     'colcol':             [ '::' ],
+    'closeclose':         [ '))' ],
     'dash':               [ '-' ],
     'dashbangdash':       [ '-:-' ],
     'dashclose':          [ '-)' ],
@@ -100,9 +102,11 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'dotdash':            [ '.-' ],
     'dotoverdash':        [ '.', '-' ],
     'dotdotdot':          [ '...' ],
+    'dotoverspacebk':     [ '. ', ' \\' ],
     'dotdotdotgt':        [ '...>' ],
     'eqoverstar':         [ '=', '*' ],
     'eqclose':            [ '=)' ],
+    'eqbangeq':           [ '=!=' ],
     'fw':                 [ '/' ],
     'fwbangbk':           [ '/!\\' ],
     'fwfwbkbk':           [ '//\\\\' ],
@@ -121,13 +125,20 @@ export const hieroglyph_table: { [key:string]: string[] } = {
     'ltcolcolcolcolgt':   [ '<::::>' ],
     'ltcolcolcolcoldotgt': [ '<::::.>' ],
     'ltdashstar':         [ '<-*' ],
+    'openatclose':        [ '(@)' ],
+    'openatatclose':      [ '(@@)' ],
+    'openatatatclose':    [ '(@@@)' ],
+    'openatatatatclose':  [ '(@@@@)' ],
     'openeq':             [ '(=' ],
     'openopencloseclose': [ '(())' ],
     'openstarclose':      [ '(*)' ],
     'semi':               [ ';' ],
+    'spacedotoverfw':     [ ' .', '/ ' ],
+    'spacefwoverdot':     [ ' /', '. ' ],
     'starbang'  :         [ '*!' ],
     'stardashgt':         [ '*->' ],
     'starovereq':         [ '*', '=' ],
+    'star':               [ '*' ],
     'starstar':           [ '**' ],
 };
 
@@ -150,6 +161,22 @@ const translation_table = [
     { addr: 22312, text: 'ltdashstar hash fwbangbk dotoverdash hash openeq eqclose nl colcol stardashgt hash bangbangbang' },
     // skeleton-room, silver, gold
     { addr: 23299, text: 'dashbangdash hash bangstar colcol hash starbang colcol nl stardashgt hash bangatbang gtstargt' },
+    // rooms of gods, part 1
+    { addr: 22775, text: 'closeclose fw hash' },
+    // rooms of gods, part 2
+    { addr: 22792, text: 'colcol ltdashstar' },
+    // rooms of gods, part 3
+    { addr: 22815, text: 'eqbangeq fw star' },
+    // upper symbol bit
+    { addr: 72096, text: 'nl' },
+    { addr: 72098, text: 'nl' },
+    { addr: 72100, text: 'nl' },
+    { addr: 72102, text: 'nl' }, //###
+    // lower symbol bit
+    { addr: 72096, text: 'bkoverspacedot' },
+    { addr: 72102, text: 'spacefwoverdot' },
+    { addr: 72104, text: 'spacedotoverfw' },
+    { addr: 72106, text: 'dotoverspacebk' },
     // bricks
     { addr: 85034, text: 'ltdotgt' },
     { addr: 85114, text: 'ltcolgt' },
@@ -171,6 +198,11 @@ const translation_table = [
     { addr: 61534, text: 'ltcolcolcolcoldotgt' },
     { addr: 61369, text: 'nl' },
     { addr: 61460, text: 'nl' },
+    // deities
+    { addr: 72056, text: 'openatclose' },
+    { addr: 72062, text: 'openatatclose' },
+    { addr: 72070, text: 'openatatatclose' },
+    { addr: 72082, text: 'openatatatatclose' },
 ];
 
 export type Inscription = {
