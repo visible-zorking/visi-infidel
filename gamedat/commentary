@@ -22,6 +22,17 @@ attr:RMUNGBIT: Not applied to real objects. `RMUNGBIT` is a hack used in grammar
 glob:P-SYNTAX: The grammar line found when the most recent command was parsed. (Except for simple direction commands, which are a special case.) See the Grammar tab.
 
 
+OBJTREE-LEGEND: In this list, `Rooms` are rooms and `Items` are regular items. (Sometimes portable, sometimes not.)
+	`Scen` indicates scenery objects. These exist in multiple places; for example, the [~obj:SAND] is visible from every above-ground room.
+	`Glob` indicates a global object, which is *always* visible, or at least mentionable. For example, [~obj:PLANE] is global – not because grues are always present, but so you can always try `WHERE IS THE PLANE`.
+
+obj:LOCAL-GLOBALS: This is a container for scenery objects like [~obj:SAND], which are visible from many locations in the game.
+
+src:GLOBBALS-22: This refers to the word `ZZMGCK` in [~obj:LOCAL-GLOBALS], above.
+	Why is this synonym necessary? Does it need to be alphabetically last? Not clear! Most Infocom games have it (or a variation), but some say “No, this synonym doesn’t need to exist” instead.
+	If you type `EXAMINE ZZMGCK`, the parser finds [~obj:LOCAL-GLOBALS]. But that object is nameless, so you get a garbage reply. Go on, try it.
+
+
 src:ANTE-692: This is the best line in the game.
 
 obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
