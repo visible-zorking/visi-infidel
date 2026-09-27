@@ -68,9 +68,26 @@ attr:BURNBIT: Set for objects which the player can `BURN`. (It might be a bad id
 
 attr:RLANDBIT: Notionally this is for rooms which are solid ground. But *Infidel* doesn’t make use of this; every room has `RLANDBIT`.
 
+attr:DONTTAKE: Set for objects which should be excluded from `TAKE ALL`.
+
+attr:OPENBIT: A somewhat loose flag used by open containers, open doors, and things you can `PUT SOMETHING IN`. (But a few containers instead use [attr:SURFACEBIT] to indicate closed/openness. See the [obj:TRUNK].)
+
+attr:SURFACEBIT: This is set for supporters; that is, things you can `PUT SOMETHING ON`.
+	Unusually, *Infidel* also uses this to indicate some *closed containers*. See the [obj:TRUNK].
+
+
+obj:TRUNK: The trunk has the unusual property of being *both* a container and a supporter. When it’s closed, the trunk has [attr:SURFACEBIT] and you can balance things on it. When you open it, that stuff falls off and you see the contents instead.
+	The Z-machine isn’t built for this; a Z-object has only one contents list. To make it work, the game has to store the “real” contents in a table ([~glob:TRUNK-TBL]) and swap them in at `OPEN` time. See [rtn:TBL-TO-INSIDE] and [rtn:INSIDE-OBJ-TO].
+
+rtn:TBL-TO-INSIDE: Handle opening a container/supporter like the [obj:TRUNK] or [~obj:CRATE]. If there’s anything on top, it slides off; then the items listed in a given table are moved inside.
+	For these container/supporters, we check [attr:SURFACEBIT] (rather than [attr:OPENBIT]) to decide whether it’s closed or open.
+
+rtn:INSIDE-OBJ-TO: Handle closing a container/supporter like the [obj:TRUNK] or [~obj:CRATE]. The contents are removed and listed in a given table.
+	For these container/supporters, we check [attr:SURFACEBIT] (rather than [attr:OPENBIT]) to decide whether it’s closed or open.
 
 
 obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
+
 
 src:ANTE-692: This is the best line in the game.
 
