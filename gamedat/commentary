@@ -9,6 +9,20 @@
 
 ABOUT: Welcome to the commentary track!
 
+rtn:V-VERSION: Print the title, release, and serial number.
+	There are two known versions of the game, both called “Release 22”. This one is dated 1984, a year after the initial launch in 1983. The only significant difference is that the hieroglyphic texts are tagged to display in a fixed-width font. (Important for the brand-new Macintosh port, which used a proportional body font!)
+
+
+GRAMMAR-LEGEND: This is the list of verb forms which the game recognizes. (Simple directions like `NORTH` are a special case; they’re not listed here.) These are compiled from the [SYNTAX|~src:SYNTAX-31] file.
+	Objects in a verb line have various flags which give hints about their usage. An object attribute (like `BURNBIT`) means that if the player doesn’t name an object, the parser will try to guess one with that attribute.
+	The other flag letters have specific meanings: the object must be **h**eld; the object will be **t**aken if not held; the object should be **i**n the room or **o**n the ground; the object should be **p**ossessed or **c**arried in a container. (Yes, they’re confusing. Infocom’s own docs say “No one really understands them except Stu” (Galley).)
+
+attr:RMUNGBIT: Not applied to real objects. `RMUNGBIT` is a hack used in grammar lines; it means the object is optional (but the preposition before it is required). This allows the parser to accept commands like [LOOK AROUND|~src:SYNTAX-314].
+
+glob:P-SYNTAX: The grammar line found when the most recent command was parsed. (Except for simple direction commands, which are a special case.) See the Grammar tab.
+
+
+src:ANTE-692: This is the best line in the game.
 
 obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
 
@@ -23,3 +37,7 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 ### SURFACEBIT used for an open flag
 ### DONTTAKE vs TRYTAKEBIT?
 ### always LUCKY
+### Middle Path ENDLESS is wrong
+### DESERT-LOC is approximate
+### TINY-LANDING
+### beam desc broken
