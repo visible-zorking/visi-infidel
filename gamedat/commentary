@@ -33,6 +33,8 @@ src:GLOBALS-22: This refers to the word `ZZMGCK` in [~obj:LOCAL-GLOBALS], above.
 	If you type `EXAMINE ZZMGCK`, the parser finds [~obj:LOCAL-GLOBALS]. But that object is nameless, so you get a garbage reply. Go on, try it.
 
 
+rtn:GO: Set up the world at the start of the game. Start the timers. Print the banner. Set all those useful globals like [~glob:HERE] and [~glob:PLAYER].
+
 obj:ADVENTURER: Yes, the player’s printed name is “cretin”, although the game rarely says so. (The error for boarding a vehicle you’re already in mentions it.) This sort of sarcastic insult hasn’t aged too well, but MIT culture had a lot of it. Compare [glob:WINNER], and also the old MIT [Jargon File|https://jargon-file.org/archive/jargon-1.0.0.33.dos.txt].
 	Note that if you refer to `ME` (or `CRETIN`), you get the [*obj:ME] global object, not the `ADVENTURER`.
 
@@ -42,7 +44,7 @@ obj:ME: A global object which is always in scope. Commands referring to `ME` hit
 glob:PLAYER: `PLAYER` is always the [~obj:ADVENTURER]. Compare [glob:WINNER].
 
 glob:WINNER: `WINNER` is the actor in the current command. (Compare [glob:PLAYER].) 
-	`WINNER` is always [~obj:ADVENTURER]. For a command like `MAN, GO EAST` it shifts to the named NPC, but *Infidel* has no NPCs.
+	`WINNER` is always [~obj:ADVENTURER]. For a command like `FRED, GO EAST` it shifts to the named NPC, but *Infidel* has no NPCs.
 	“Winner” is just as sarcastic as “[cretin|obj:ADVENTURER]”, but from the other side.
 
 glob:HERE: The location of the [glob:WINNER].
@@ -55,16 +57,30 @@ rtn:LIT?: Determine whether a given location has light. This is true if the room
 glob:LOW-DIRECTION: Properties with this value and above are directions.
 
 
+attr:ONBIT: Set for glowing objects and naturally-illuminated rooms.
+	See also [attr:FLAMEBIT], objects which are on fire.
+
+attr:FLAMEBIT: Set for objects which are on fire. Such objects normally also have [attr:ONBIT].
+	This is different from [attr:BURNBIT], which indicates objects that the player can `BURN`.
+
+attr:BURNBIT: Set for objects which the player can `BURN`. (It might be a bad idea, but you can do it.)
+	This is different from [attr:FLAMEBIT], which indicates objects that are currently on fire.
+
+attr:RLANDBIT: Notionally this is for rooms which are solid ground. But *Infidel* doesn’t make use of this; every room has `RLANDBIT`.
+
+
+
+obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
 
 src:ANTE-692: This is the best line in the game.
 
 obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
 
-obj:GLOBALS: *Bug:* The [obj:KEY] is defined as being in `GLOBALS`, rather than [obj:GLOBAL-OBJECTS]. This accidentally creates `GLOBALS` as a nameless object which cannot be referred to. The [obj:KEY] can’t be referred to either.
+obj:GLOBALS: *Bug:* The [obj:KEY] is defined as being in `GLOBALS`, rather than [~obj:GLOBAL-OBJECTS]. This accidentally creates `GLOBALS` as a nameless object which cannot be referred to. The [obj:KEY] can’t be referred to either.
 
-obj:KEY: The trunk key doesn’t appear in the game. This object is probably meant to support commands like `FIND KEY`. However, it was never fully implemented. It is accidentally located in an object called [obj:GLOBALS] (rather than the correct [obj:GLOBAL-OBJECTS]), so it can’t even be referred to.
+obj:KEY: The trunk key doesn’t appear in the game. This object is probably meant to support commands like `FIND KEY`. However, it was never fully implemented. It is accidentally located in an object called [obj:GLOBALS] (rather than the correct [~obj:GLOBAL-OBJECTS]), so it can’t even be referred to.
 
-obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-STAIRWAY`. This is a typo for [~obj:TOP-OF-STAIRS]. (Which is not where the player starts anyhow; [rtn:GO] moves the player to [~obj:TENT] at startup time.)
+obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-STAIRWAY`. This is a typo for [~obj:TOP-OF-STAIRS]. (Which is not where the player starts anyhow; [rtn:GO] moves the player to [~obj:COT] at startup time.)
 	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
 
 ### EMPTY-MATCHES has broken adjective
