@@ -56,6 +56,13 @@ rtn:LIT?: Determine whether a given location has light. This is true if the room
 
 glob:LOW-DIRECTION: Properties with this value and above are directions.
 
+glob:LOAD-ALLOWED: The maximum weight you can carry.
+
+glob:FUMBLE-NUMBER: The maximum number of objects you can carry. (The [~obj:KNAPSACK] helps here.)
+
+glob:P-WON: Set if the parser successfully parsed a command. (As opposed to a blank line or an error.)
+	No relation to whether the *player* has won.
+
 
 attr:ONBIT: Set for glowing objects and naturally-illuminated rooms.
 	See also [attr:FLAMEBIT], objects which are on fire.
