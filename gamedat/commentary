@@ -63,6 +63,12 @@ glob:FUMBLE-NUMBER: The maximum number of objects you can carry. (The [~obj:KNAP
 glob:P-WON: Set if the parser successfully parsed a command. (As opposed to a blank line or an error.)
 	No relation to whether the *player* has won.
 
+rtn:ZPROB: This function is never called.
+	Every die-roll in *Infidel* uses the one-argument form of [PROB|~src:MACROS-112]. That’s compiled as an inlined `@RANDOM` opcode, not `ZPROB`.
+	`ZPROB` has extra logic to decrease your chance of success if you are un-[glob:LUCKY]. But nothing in the game makes you un-[glob:LUCKY], so this is never needed.
+
+glob:LUCKY: In *Infidel*, you are always lucky. Or, hm, maybe I shouldn’t put it that way. This flag is always set, anyhow.
+
 
 attr:ONBIT: Set for glowing objects and naturally-illuminated rooms.
 	See also [attr:FLAMEBIT], objects which are on fire.
@@ -119,6 +125,8 @@ rtn:INSIDE-OBJ-TO: Handle closing a container/supporter like the [obj:TRUNK] or 
 obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
 
 
+src:CAMP-2289: The location given for the pyramid (and your camp) is not really on the Nile. It’s about forty miles west of Aswan. There was nothing there in the 1980s when *Infidel* was written, and there’s nothing there now.
+
 src:ANTE-692: This is the best line in the game.
 
 obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
@@ -131,9 +139,6 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
 
 ### EMPTY-MATCHES has broken adjective
-### SURFACEBIT used for an open flag
-### DONTTAKE vs TRYTAKEBIT?
-### always LUCKY
 ### Middle Path ENDLESS is wrong
 ### DESERT-LOC is approximate
 ### TINY-LANDING
