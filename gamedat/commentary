@@ -83,6 +83,23 @@ attr:SURFACEBIT: This is set for supporters; that is, things you can `PUT SOMETH
 	Unusually, *Infidel* also uses this to indicate some *closed containers*. See the [obj:TRUNK].
 
 
+TIMERS-LEGEND: A list of the timers running (or paused) in the timer table ([~glob:C-TABLE]). Positive numbers count down (while enabled) and call the named function after that many turns. Negative numbers are called every turn while the timer is enabled.
+	This list only grows as you play; timers can be added, started, and stopped, but not removed.
+
+glob:C-INTS: Indicates how much of the timer table ([*glob:C-TABLE]) is used. This counts down from `C-TABLELEN`, which is 180.
+
+glob:C-DEMONS: Indicates how much of the timer table is used for daemons.
+	The difference between daemons and timers is that timers run every turn; daemons run every *input*, even if no turn passes. But *Infidel* does not use daemons.
+
+glob:C-TABLE: The timer table. See the “Timers” tab for a current listing.
+
+rtn:I-GROWL: The hunger timer. You only need to eat once; when you do, this is permanently disabled.
+
+rtn:I-GINANDTONIC: The outdoors thirst timer. This is disabled when you enter the pyramid (and re-enabled if you leave).
+
+rtn:I-PYRAMID-DRINK: The indoors thirst timer. This only runs if you eat while inside the pyramid, and then you only need to drink once.
+
+
 obj:TRUNK: The trunk has the unusual property of being *both* a container and a supporter. When it’s closed, the trunk has [attr:SURFACEBIT] and you can balance things on it. When you open it, that stuff falls off and you see the contents instead.
 	The Z-machine isn’t built for this; a Z-object has only one contents list. To make it work, the game has to store the “real” contents in a table ([~glob:TRUNK-TBL]) and swap them in at `OPEN` time. See [rtn:TBL-TO-INSIDE] and [rtn:INSIDE-OBJ-TO].
 
