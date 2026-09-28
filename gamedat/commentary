@@ -99,6 +99,12 @@ rtn:I-GINANDTONIC: The outdoors thirst timer. This is disabled when you enter th
 
 rtn:I-PYRAMID-DRINK: The indoors thirst timer. This only runs if you eat while inside the pyramid, and then you only need to drink once.
 
+rtn:I-PARACHUTE: This handles the air delivery of your [~obj:CRATE].
+
+rtn:I-TORCH: This timer handles your torch burning down. Unlike the lamp timers in *Zork*, this runs every turn, incrementing [glob:TORCH-TURNS].
+
+glob:TORCH-TURNS: How many turns the torch has burned. This expresses how much oil the torch has left, but counting up rather than down.
+
 
 obj:TRUNK: The trunk has the unusual property of being *both* a container and a supporter. When it’s closed, the trunk has [attr:SURFACEBIT] and you can balance things on it. When you open it, that stuff falls off and you see the contents instead.
 	The Z-machine isn’t built for this; a Z-object has only one contents list. To make it work, the game has to store the “real” contents in a table ([~glob:TRUNK-TBL]) and swap them in at `OPEN` time. See [rtn:TBL-TO-INSIDE] and [rtn:INSIDE-OBJ-TO].
