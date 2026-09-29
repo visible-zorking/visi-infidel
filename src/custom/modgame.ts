@@ -5,9 +5,9 @@ import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from 
 import { translation_addrs, HieroDictType } from './info';
 
 export type SpecificInfidel = {
-  trunk_tbl: number[];
-  crate_tbl: number[];
-  slab_tbl: number[];
+    trunk_tbl: number[];
+    crate_tbl: number[];
+    slab_tbl: number[];
 };
 
 export function get_specifics(engine: GnustoEngine, state: ZState): SpecificInfidel
