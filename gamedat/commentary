@@ -109,7 +109,7 @@ rtn:I-PARACHUTE: This handles the air delivery of your [~obj:CRATE].
 
 rtn:I-TORCH: This timer handles your torch burning down. Unlike the lamp timers in *Zork*, this runs every turn, incrementing [glob:TORCH-TURNS].
 
-glob:TORCH-TURNS: How many turns the torch has burned. This expresses how much oil the torch has left, but counting up rather than down.
+glob:TORCH-TURNS: How many turns the torch has burned. This expresses how much oil the torch has left, counting up rather than down.
 
 
 obj:TRUNK: The trunk has the unusual property of being *both* a container and a supporter. When it’s closed, the trunk has [attr:SURFACEBIT] and you can balance things on it. When you open it, that stuff falls off and you see the contents instead.
@@ -120,6 +120,13 @@ rtn:TBL-TO-INSIDE: Handle opening a container/supporter like the [obj:TRUNK] or 
 
 rtn:INSIDE-OBJ-TO: Handle closing a container/supporter like the [obj:TRUNK] or [~obj:CRATE]. The contents are removed and listed in a given table.
 	For these container/supporters, we check [attr:SURFACEBIT] (rather than [attr:OPENBIT]) to decide whether it’s closed or open.
+
+glob:TRUNK-TBL: The contents of the [obj:TRUNK] when it is closed.
+
+glob:CRATE-TBL: The contents of the [~obj:CRATE] when it is closed.
+
+glob:SLAB-TBL: The contents of the [~obj:SLAB] when it is closed.
+
 
 
 obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
