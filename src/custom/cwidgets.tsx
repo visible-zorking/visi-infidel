@@ -78,6 +78,11 @@ export function global_value_display(tag: string, value: number, glo: GlobalData
         return (
             <VarShowGridLoc value={ value } />
         )
+
+    case 'OBJLISTTABLE':
+        return (
+            <VarShowObjectListTable value={ value } />
+        )
     }
     
     return null;
@@ -161,5 +166,48 @@ function VarShowGridLoc({ value }: { value:number })
     
     return (
         <span>{ value }=<i>{ ystr }&#xD7;{ xstr }</i></span>
+    );
+}
+
+function VarShowObjectListTable({ value }: { value:number })
+{
+    let rctx = useContext(ReactCtx);
+    let zstate = rctx.zstate;
+
+    let tbl: number[];
+
+    if (value == zstate.globals[21])  // TRUNK-TBL
+        tbl = zstate.specifics.trunk_tbl;
+    else if (value == zstate.globals[5])  // CRATE-TBL
+        tbl = zstate.specifics.crate_tbl;
+    else if (value == zstate.globals[44])  // SLAB-TBL
+        tbl = zstate.specifics.slab_tbl;
+    else return (
+        <span>{ value }=<i>???</i></span>
+    );
+
+    let ells: JSX.Element[] = [];
+
+    let index = 0;
+    for (let val of tbl) {
+        if (val) {
+            ells.push(
+                <span key={ index }>
+                    { index ? ', ' : null }
+                    <VarShowObject value={ val } />
+                </span>
+            );
+            index++;
+        }
+    }
+
+    if (index == 0) {
+        return (
+            <i>no objects</i>
+        );
+    }
+
+    return (
+        <span>{ ells }</span>
     );
 }
