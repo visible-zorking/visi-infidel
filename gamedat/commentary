@@ -139,6 +139,7 @@ rtn:GET-LOST-FCN: Handles a move from a mapped desert location (camp or `EX`) to
 rtn:DESERT-EXIT-FCN: Handles actions in the [~obj:ENDLESS-DESERT].
 	A dropped item has a 33% chance of disappearing forever.
 	Moving may or may not return the player to a mapped desert location (camp or `EX`). Items that *didn’t* disappear are shuffled off to [glob:DESERT-TABLE] so that [~obj:ENDLESS-DESERT] can simulate multiple locations.
+	(But see [glob:DESERT-TABLE] for a fairly terrible bug!)
 
 glob:DESERT-LOC: Encodes your current grid location when you are in [~obj:ENDLESS-DESERT]. If you’re in camp or a mapped desert location, this value is not updated and not used.
 	The encoding is effectively `latitude*50 + longitude`, with appropriate offsets for your starting point. This means that the desert “wraps” if you go far enough east or west. You can try this in the game! Not dying on the way takes careful timing, though.
@@ -149,6 +150,7 @@ glob:MAP-TBL: For each mapped desert location, give its grid location (latitude 
 	Really, these values could be computed from the room’s [prop:ENDLESS] property. It might even be faster than a table lookup, although that depends on how fast `MOD` is computed by the interpreter. (Not necessarily fast on 6502 hardware!)
 
 glob:DESERT-TABLE: Objects in the [~obj:ENDLESS-DESERT] are supposed to stay put if you drop them. (Unless they disappear entirely, which is possible.) To simulate this, as you walk around the [~obj:ENDLESS-DESERT], objects are swapped into and out of this table.
+	...Or that’s what *should* happen. Instead, due to a compiler bug, the objects are shuffled into the game header! It’s not clear what effect this has on game behavior. Nobody *wants* to get lost in the desert, so this is poorly tested.
 
 src:CAMP-2289: The location given for the pyramid (and your camp) is not really on the Nile. It’s about forty miles west of Aswan. There was nothing there in the 1980s when *Infidel* was written, and there’s nothing there now.
 
