@@ -8,7 +8,7 @@ import { set_runner } from '../visi/combuild';
 import { VisiZorkApp, AppContext, set_app_context } from '../visi/main';
 
 import { init_hiero_dict } from './info';
-import { update_translation_list } from './modgame';
+import { get_specifics, update_translation_list } from './modgame';
 
 let runner: GnustoRunner;
 let engine: GnustoEngine;
@@ -44,6 +44,7 @@ export function init(runnerref: any)
 
     let appctx: AppContext = {
         launchtoken: launchtoken,
+        reportspecs: get_specifics,
     }
     
     set_app_context(engine, initprefs, appctx);

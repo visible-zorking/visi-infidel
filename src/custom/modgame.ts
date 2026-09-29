@@ -4,6 +4,39 @@ import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from 
 
 import { translation_addrs, HieroDictType } from './info';
 
+export type SpecificInfidel = {
+  trunk_tbl: number[];
+  crate_tbl: number[];
+  slab_tbl: number[];
+};
+
+export function get_specifics(engine: GnustoEngine, state: ZState): SpecificInfidel
+{
+    let trunk_tbl: number[] = [];
+    let crate_tbl: number[] = [];
+    let slab_tbl: number[] = [];
+    
+    let addr = state.globals[21]; // TRUNK-TBL
+    let count = engine.getWord(addr);
+    for (let ix=0; ix<count; ix++) {
+        trunk_tbl.push(engine.getWord(addr + 2*(ix+1)));
+    }
+    
+    addr = state.globals[5]; // CRATE-TBL
+    count = engine.getWord(addr);
+    for (let ix=0; ix<count; ix++) {
+        crate_tbl.push(engine.getWord(addr + 2*(ix+1)));
+    }
+    
+    addr = state.globals[44]; // SLAB-TBL
+    count = engine.getWord(addr);
+    for (let ix=0; ix<count; ix++) {
+        slab_tbl.push(engine.getWord(addr + 2*(ix+1)));
+    }
+    
+    return { trunk_tbl, crate_tbl, slab_tbl };
+}
+
 export type TranslationEntry = {
     key: string,
     hieros: string[],
