@@ -150,7 +150,7 @@ glob:MAP-TBL: For each mapped desert location, give its grid location (latitude 
 	Really, these values could be computed from the room’s [prop:ENDLESS] property. It might even be faster than a table lookup, although that depends on how fast `MOD` is computed by the interpreter. (Not necessarily fast on 6502 hardware!)
 
 glob:DESERT-TABLE: Objects in the [~obj:ENDLESS-DESERT] are supposed to stay put if you drop them. (Unless they disappear entirely, which is possible.) To simulate this, as you walk around the [~obj:ENDLESS-DESERT], objects are swapped into and out of this table.
-	...Or that’s what *should* happen. Instead, due to a compiler bug, the objects are shuffled into the game header! It’s not clear what effect this has on game behavior. Nobody *wants* to get lost in the desert, so this is poorly tested.
+	...Or that’s what *should* happen. Instead, due to a compiler bug, the objects are shuffled into the game header! If you really work at it, you can corrupt the abbreviations table this way.
 
 src:CAMP-2289: The location given for the pyramid (and your camp) is not really on the Nile. It’s about forty miles west of Aswan. There was nothing there in the 1980s when *Infidel* was written, and there’s nothing there now.
 
