@@ -63,6 +63,9 @@ glob:LOAD-ALLOWED: The maximum weight you can carry.
 
 glob:FUMBLE-NUMBER: The maximum number of objects you can carry. (The [~obj:KNAPSACK] helps here.)
 
+prop:SIZE: An object with no defined `SIZE` defaults to 5. (See the [property definition|~src:INFIDEL-39].)
+	You are limited to carrying objects whose total `SIZE` is 100 ([~glob:LOAD-ALLOWED]). Containers are limited by their [prop:CAPACITY]. The first case makes `SIZE` seem to be a weight, whereas the second seems more like a measurement of bulk. But the chalice puzzle ([~rtn:PUSH-DISC-FCN]) is definitely about weight, so we’ll go with that.
+
 glob:P-WON: Set if the parser successfully parsed a command. (As opposed to a blank line or an error.)
 	No relation to whether the *player* has won.
 
