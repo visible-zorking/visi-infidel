@@ -109,6 +109,7 @@ rtn:I-GINANDTONIC: The outdoors thirst timer. This is disabled when you enter th
 rtn:I-PYRAMID-DRINK: The indoors thirst timer. This only runs if you eat while inside the pyramid, and then you only need to drink once.
 
 rtn:I-PARACHUTE: This handles the air delivery of your [~obj:CRATE].
+	If you’re outdoors when the crate lands, it “luckily” lands right in front of you. If you’re in a tent, the landing spot is randomly selected from [~glob:ROOM-LTBL].
 
 rtn:I-TORCH: This timer handles your torch burning down. Unlike the lamp timers in *Zork*, this runs every turn, incrementing [glob:TORCH-TURNS].
 
