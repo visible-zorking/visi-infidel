@@ -54,6 +54,9 @@ glob:LIT: Whether the current location has light. Set by calling the [rtn:LIT?] 
 rtn:LIT?: Determine whether a given location has light. This is true if the room or anything in it has [attr:ONBIT].
 	This routine is used to set the [glob:LIT] variable.
 
+prop:CAPACITY: For container objects, this is the limit (total [prop:SIZE]) of what the container can hold.
+	For desert rooms, this is how deep a hole has been dug at that location. See [~glob:DIGGER-LTBL].
+
 glob:LOW-DIRECTION: Properties with this value and above are directions.
 
 glob:LOAD-ALLOWED: The maximum weight you can carry.
@@ -154,6 +157,15 @@ glob:DESERT-TABLE: Objects in the [~obj:ENDLESS-DESERT] are supposed to stay put
 
 glob:PROP-TBL: Seems to have been intended to stash the location of holes dug out in the [~obj:ENDLESS-DESERT]. This feature was disabled before release, and was [buggy|https://blog.zarfhome.com/2026/10/infidel-goes-wild] anyhow.
 
+glob:DIGGER-LTBL: Descriptions for the holes you can dig in the desert. (But not the  [~obj:ENDLESS-DESERT].) The size of the hole is given by the room’s [prop:CAPACITY] property.
+
+rtn:RANDOMIZE-HOLES: When the game begins, this adjusts the hole size for the desert rooms listed in [~glob:RANDOM-ROOM-LTBL]. These rooms have a [prop:CAPACITY] initially set, but this routine resets them to 1 or 2 for minor game variation.
+	(The hole at the pyramid’s location is *not* randomized, no doubt to ease the lives of playtesters.)
+
+glob:RANDOM-ROOM-LTBL: Desert locations whose hole size is adjusted by [rtn:RANDOMIZE-HOLES].
+
+glob:ROOM-LTBL: Rooms where the [~obj:CRATE] might randomly land if you’re indoors when it hits the ground. (If you’re outdoors, it “luckily” lands right in front of you.)
+
 src:CAMP-2289: The location given for the pyramid (and your camp) is not really on the Nile. It’s about forty miles west of Aswan. There was nothing there in the 1980s when *Infidel* was written, and there’s nothing there now.
 
 
@@ -167,6 +179,7 @@ obj:KEY: The trunk key doesn’t appear in the game. This object is probably mea
 
 obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-STAIRWAY`. This is a typo for [~obj:TOP-OF-STAIRS]. (Which is not where the player starts anyhow; [rtn:GO] moves the player to [~obj:COT] at startup time.)
 	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
+
 
 ### EMPTY-MATCHES has broken adjective
 ### Middle Path ENDLESS is wrong
