@@ -186,6 +186,11 @@ rtn:HIERO-FCN: Displays the text of all hieroglyphs written on walls and fixed o
 src:BARGE-598: *Bug:* The description of the beam, including its `/!\` hieroglyph, is never displayed. The original 1983 release of the game doesn’t suffer from this problem. It was clearly introduced when the text was moved as part of marking the hieroglyphs as fixed-width text.
 
 
+obj:TINY-LANDING: This room represents the end of the cut-off north stairs. Trying to take these generally means you either die or climb safely down the rope. But you can stop halfway with the (obscure) command `CLIMB DOWN FEW STAIRS`. The [~obj:FEW-STEPS] object is distinct from [~obj:NORTH-STAIRS], even though they both represent the northern staircase.
+	(Why? I suppose this is meant to represent moving carefully, expressing your awareness that the stairs end in a drop. But there’s no benefit to doing it this way. Perhaps an earlier draft of the game required climbing down in two stages?)
+
+obj:FEW-STEPS: This is really the same staircase as [~obj:NORTH-STAIRS]. See [obj:TINY-LANDING].
+
 
 src:ANTE-692: This is the best line in the game.
 
@@ -200,4 +205,3 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 
 
 ### DESERT-LOC is approximate
-### TINY-LANDING
