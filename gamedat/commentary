@@ -135,10 +135,12 @@ glob:CRATE-TBL: The contents of the [~obj:CRATE] when it is closed.
 glob:SLAB-TBL: The contents of the [~obj:SLAB] when it is closed.
 
 
-
 obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
 
 obj:EMPTY-MATCHES: This tries to use the word `EMPTY` as an adjective. However, the dictionary entry lacks the adjective flag for some reason.
+
+src:CAMP-1666: Patricia Fogleman was a Harvard grad student who assisted with the game’s Egyptology. See the [Digital Antiquarian article|https://www.filfre.net/2013/04/infidel/] on *Infidel*.
+	Muffy Berlyn, who was later attested to have at least a design credit, is not mentioned at all.
 
 
 prop:ENDLESS: Encodes the grid location of outdoors room that abut [~obj:ENDLESS-DESERT]. This is used to set your coordinates when you transition from a desert location *to* [~obj:ENDLESS-DESERT]. See [rtn:GET-LOST-FCN].
@@ -176,6 +178,15 @@ glob:ROOM-LTBL: Rooms where the [~obj:CRATE] might randomly land if you’re ind
 src:CAMP-2289: The location given for the pyramid (and your camp) is not really on the Nile. It’s about forty miles west of Aswan. There was nothing there in the 1980s when *Infidel* was written, and there’s nothing there now.
 
 
+obj:HIEROGLYPHS: This object represents all the *scenery* hieroglyphs -- those written on walls and fixed objects. Their text is displayed by [rtn:HIERO-FCN].
+
+rtn:HIERO-FCN: Displays the text of all hieroglyphs written on walls and fixed objects.
+	The line `<PUT 0 8 ...>` sets or clears a header bit which tells the interpreter to display text in a fixed-width font. These lines were added in 1984 for the brand-new Macintosh port of the game. The Mac interpreter used a fancy *proportional* font for most of the game text, so the hieroglyphs suddenly needed special treatment.
+
+src:BARGE-598: *Bug:* The description of the beam, including its `/!\` hieroglyph, is never displayed. The original 1983 release of the game doesn’t suffer from this problem. It was clearly introduced when the text was moved as part of marking the hieroglyphs as fixed-width text.
+
+
+
 src:ANTE-692: This is the best line in the game.
 
 obj:TABLE: *Bug:* [~obj:GCUP-ROOM] and [~obj:SCUP-ROOM] refer to a scenery object called `TABLE`, but no such object is ever defined. The result is a nameless object which cannot be referred to.
@@ -190,5 +201,3 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 
 ### DESERT-LOC is approximate
 ### TINY-LANDING
-### beam desc broken
-### Fogleman?
