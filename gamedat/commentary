@@ -203,5 +203,3 @@ obj:KEY: The trunk key doesn’t appear in the game. This object is probably mea
 obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-STAIRWAY`. This is a typo for [~obj:TOP-OF-STAIRS]. (Which is not where the player starts anyhow; [rtn:GO] moves the player to [~obj:COT] at startup time.)
 	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
 
-
-### DESERT-LOC is approximate
