@@ -138,6 +138,9 @@ glob:SLAB-TBL: The contents of the [~obj:SLAB] when it is closed.
 
 obj:WATER: Interestingly, the [~obj:CANTEEN] is created full of `WATER`. [rtn:GO] removes the `WATER` at game startup time.
 
+obj:EMPTY-MATCHES: This tries to use the word `EMPTY` as an adjective. However, the dictionary entry lacks the adjective flag for some reason.
+
+
 prop:ENDLESS: Encodes the grid location of outdoors room that abut [~obj:ENDLESS-DESERT]. This is used to set your coordinates when you transition from a desert location *to* [~obj:ENDLESS-DESERT]. See [rtn:GET-LOST-FCN].
 	The “inner” mapped locations ([~obj:FIRE], [~obj:P5], [~obj:EX4], [~obj:EX5]) don’t need this property. ([~obj:P5] has it, but the value is meaningless and wrong.)
 
@@ -185,8 +188,6 @@ obj:TOP-OF-STAIRWAY: *Bug:* The [obj:ADVENTURER] is defined as being in `TOP-OF-
 	The result is that the compiler creates a nameless object called `TOP-OF-STAIRWAY` which cannot be referred to. 
 
 
-### EMPTY-MATCHES has broken adjective
-### Middle Path ENDLESS is wrong
 ### DESERT-LOC is approximate
 ### TINY-LANDING
 ### beam desc broken
