@@ -1,4 +1,4 @@
-*Infidel* itself was originally written by Michael Berlyn, assisted by
+*Infidel* was originally written by Michael Berlyn, assisted by
 Patricia Fogleman and Muffy Berlyn. It is copyright 1983 (etc) by
 Infocom, then Activision, then renamed to Mediagenic, then Bobby
 Kotick bought it and renamed it Activision, then Vivendi bought it and
